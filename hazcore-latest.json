@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-11-28T18:00:47.071190+00:00",
+  "generated_utc": "2026-11-28T18:05:35.987405+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:15.702047+00:00"
+      "checked_utc": "2026-11-28T18:05:06.971331+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:29.153513+00:00"
+      "checked_utc": "2026-11-28T18:05:21.610133+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:37.461016+00:00"
+      "checked_utc": "2026-11-28T18:05:30.396389+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:38.453074+00:00"
+      "checked_utc": "2026-11-28T18:05:30.834106+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:39.554029+00:00"
+      "checked_utc": "2026-11-28T18:05:31.876697+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:40.357423+00:00"
+      "checked_utc": "2026-11-28T18:05:32.893492+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:44.435564+00:00"
+      "checked_utc": "2026-11-28T18:05:33.688465+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:45.953500+00:00"
+      "checked_utc": "2026-11-28T18:05:35.049895+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:46.491591+00:00"
+      "checked_utc": "2026-11-28T18:05:35.397585+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-28T18:00:47.065110+00:00"
+      "checked_utc": "2026-11-28T18:05:35.986137+00:00"
     }
   },
   "source_warnings": [
@@ -81,6 +81,13 @@
       "message": "[EARTHQUAKE UPDATE] M5.01 | 6 km WSW of Manhattan Beach, CA | Depth: 12.23 km | UTC: 2026-11-28 17:30:29.840000+00:00 | Source: USGS",
       "detected_utc": "2026-11-28T17:50:38.383635+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[VOLCANO HVO] Kilauea | 2026-11-28 | YELLOW / ADVISORY | Source: USGS-HVO",
+      "detected_utc": "2026-11-28T18:05:35.986693+00:00",
+      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-28T17:08:29+00:00",
       "source_link_type": "report"
     }
   ],
