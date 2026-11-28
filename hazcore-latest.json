@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-11-28T19:20:37.155129+00:00",
+  "generated_utc": "2026-11-28T19:25:35.255488+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:09.184141+00:00"
+      "checked_utc": "2026-11-28T19:25:07.050234+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:22.477496+00:00"
+      "checked_utc": "2026-11-28T19:25:20.437878+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:31.114333+00:00"
+      "checked_utc": "2026-11-28T19:25:29.752273+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:31.840351+00:00"
+      "checked_utc": "2026-11-28T19:25:30.125975+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:32.855154+00:00"
+      "checked_utc": "2026-11-28T19:25:31.105790+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:33.854400+00:00"
+      "checked_utc": "2026-11-28T19:25:32.157350+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:34.611034+00:00"
+      "checked_utc": "2026-11-28T19:25:32.974660+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:36.209138+00:00"
+      "checked_utc": "2026-11-28T19:25:34.303339+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:36.586305+00:00"
+      "checked_utc": "2026-11-28T19:25:34.475485+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-28T19:20:37.153663+00:00"
+      "checked_utc": "2026-11-28T19:25:35.253993+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-11-27 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-11-27T19:20:38.506793+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-27T18:36:14+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6.7 | 62 km NNW of Yelizovo, Russia | Depth: 188.422 km | UTC: 2026-11-28 13:15:06.781000+00:00 | Source: USGS",
