@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-11-29T13:30:37.369759+00:00",
+  "generated_utc": "2026-11-29T13:35:38.328648+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:09.865336+00:00"
+      "checked_utc": "2026-11-29T13:35:09.754506+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:23.152582+00:00"
+      "checked_utc": "2026-11-29T13:35:22.850302+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:31.818926+00:00"
+      "checked_utc": "2026-11-29T13:35:31.648638+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:32.480767+00:00"
+      "checked_utc": "2026-11-29T13:35:32.782643+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:33.559636+00:00"
+      "checked_utc": "2026-11-29T13:35:33.941529+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:34.404059+00:00"
+      "checked_utc": "2026-11-29T13:35:35.048856+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:35.225842+00:00"
+      "checked_utc": "2026-11-29T13:35:35.869671+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:36.652271+00:00"
+      "checked_utc": "2026-11-29T13:35:37.288935+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:36.943958+00:00"
+      "checked_utc": "2026-11-29T13:35:37.640828+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-29T13:30:37.363986+00:00"
+      "checked_utc": "2026-11-29T13:35:38.327051+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE UPDATE] M6.7 | 62 km NNW of Yelizovo, Russia | Depth: 188.422 km | UTC: 2026-11-28 13:15:06.781000+00:00 | Source: USGS",
-      "detected_utc": "2026-11-28T13:35:32.562852+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE PRIORITY] M4.71 | 6 km WSW of Manhattan Beach, CA | Depth: 12.23 km | UTC: 2026-11-28 17:30:29.840000+00:00 | Source: USGS",
