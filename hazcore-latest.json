@@ -1,52 +1,51 @@
 {
-  "generated_utc": "2026-11-29T20:05:34.853474+00:00",
+  "generated_utc": "2026-11-29T20:10:34.658760+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:07.633535+00:00"
+      "checked_utc": "2026-11-29T20:10:08.314237+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:20.571068+00:00"
+      "checked_utc": "2026-11-29T20:10:20.894898+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:29.123390+00:00"
+      "checked_utc": "2026-11-29T20:10:29.077675+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:29.539750+00:00"
+      "checked_utc": "2026-11-29T20:10:29.558336+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:30.573066+00:00"
+      "checked_utc": "2026-11-29T20:10:30.632207+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:31.595473+00:00"
+      "checked_utc": "2026-11-29T20:10:31.202958+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:32.423960+00:00"
+      "checked_utc": "2026-11-29T20:10:32.065164+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:33.785322+00:00"
+      "checked_utc": "2026-11-29T20:10:33.436216+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:34.149575+00:00"
+      "checked_utc": "2026-11-29T20:10:33.610862+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-29T20:05:34.849218+00:00"
+      "checked_utc": "2026-11-29T20:10:34.657109+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
-    "Warning: could not fetch Eastern Pacific outlook: no element found: line 1, column 0"
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
     {
