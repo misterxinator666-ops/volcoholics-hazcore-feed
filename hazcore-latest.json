@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-11-29T19:55:34.351023+00:00",
+  "generated_utc": "2026-11-29T20:00:44.137538+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:08.129046+00:00"
+      "checked_utc": "2026-11-29T20:00:15.298316+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:21.065843+00:00"
+      "checked_utc": "2026-11-29T20:00:29.152374+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:29.272614+00:00"
+      "checked_utc": "2026-11-29T20:00:37.764528+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:29.714812+00:00"
+      "checked_utc": "2026-11-29T20:00:38.907654+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:30.745178+00:00"
+      "checked_utc": "2026-11-29T20:00:40.166927+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:31.478848+00:00"
+      "checked_utc": "2026-11-29T20:00:40.964391+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:32.362389+00:00"
+      "checked_utc": "2026-11-29T20:00:41.846575+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:33.748831+00:00"
+      "checked_utc": "2026-11-29T20:00:43.224440+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:33.950301+00:00"
+      "checked_utc": "2026-11-29T20:00:43.557176+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-29T19:55:34.349410+00:00"
+      "checked_utc": "2026-11-29T20:00:44.133854+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE UPDATE] M4.5 | 6 km WSW of Manhattan Beach, CA | Depth: 12.17 km | UTC: 2026-11-28 19:41:21.230000+00:00 | Source: USGS",
-      "detected_utc": "2026-11-28T20:00:41.393359+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[VOLCANO HVO] Kilauea | 2026-11-29 | YELLOW / ADVISORY | Source: USGS-HVO",
