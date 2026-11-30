@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-11-30T03:15:33.726623+00:00",
+  "generated_utc": "2026-11-30T03:20:37.082734+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:07.412220+00:00"
+      "checked_utc": "2026-11-30T03:20:10.104248+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:20.221662+00:00"
+      "checked_utc": "2026-11-30T03:20:23.048087+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:28.448974+00:00"
+      "checked_utc": "2026-11-30T03:20:31.339736+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:28.866606+00:00"
+      "checked_utc": "2026-11-30T03:20:31.685469+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:29.810872+00:00"
+      "checked_utc": "2026-11-30T03:20:32.779742+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:30.860637+00:00"
+      "checked_utc": "2026-11-30T03:20:33.844626+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:31.619677+00:00"
+      "checked_utc": "2026-11-30T03:20:34.657227+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:32.975044+00:00"
+      "checked_utc": "2026-11-30T03:20:36.038076+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:33.146843+00:00"
+      "checked_utc": "2026-11-30T03:20:36.489443+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-30T03:15:33.722329+00:00"
+      "checked_utc": "2026-11-30T03:20:37.081277+00:00"
     }
   },
   "source_warnings": [
@@ -53,6 +53,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-11-29 | YELLOW / ADVISORY | Source: USGS-HVO",
       "detected_utc": "2026-11-29T18:45:37.502391+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-29T17:00:44+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M7.5 | 293 km ESE of Attu Station, Alaska | Depth: 31 km | UTC: 2026-11-30 03:07:45+00:00 | Source: USGS",
+      "detected_utc": "2026-11-30T03:20:37.081944+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpaoox",
       "source_link_type": "report"
     }
   ],
