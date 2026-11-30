@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-11-30T06:35:36.922259+00:00",
+  "generated_utc": "2026-11-30T06:40:39.100127+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:10.318136+00:00"
+      "checked_utc": "2026-11-30T06:40:12.230744+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:22.967080+00:00"
+      "checked_utc": "2026-11-30T06:40:24.838713+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:31.073442+00:00"
+      "checked_utc": "2026-11-30T06:40:33.022111+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:31.782695+00:00"
+      "checked_utc": "2026-11-30T06:40:33.876369+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:32.800121+00:00"
+      "checked_utc": "2026-11-30T06:40:34.892309+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:33.709816+00:00"
+      "checked_utc": "2026-11-30T06:40:35.551907+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:34.471961+00:00"
+      "checked_utc": "2026-11-30T06:40:36.393650+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:35.902212+00:00"
+      "checked_utc": "2026-11-30T06:40:37.959208+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:36.284139+00:00"
+      "checked_utc": "2026-11-30T06:40:38.483959+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-30T06:35:36.902058+00:00"
+      "checked_utc": "2026-11-30T06:40:39.081521+00:00"
     }
   },
   "source_warnings": [
@@ -109,6 +109,13 @@
       "message": "[EARTHQUAKE PRIORITY] M5.3 | 281 km ESE of Attu Station, Alaska | Depth: 10 km | UTC: 2026-11-30 05:21:59.417000+00:00 | Source: USGS",
       "detected_utc": "2026-11-30T06:25:34.996706+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefc",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M4.8 | 291 km ESE of Attu Station, Alaska | Depth: 4.2 km | UTC: 2026-11-30 06:25:01.642000+00:00 | Source: USGS",
+      "detected_utc": "2026-11-30T06:40:39.085332+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrodbj",
       "source_link_type": "report"
     }
   ],
