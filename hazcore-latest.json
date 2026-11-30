@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-11-30T13:45:31.941194+00:00",
+  "generated_utc": "2026-11-30T13:50:28.938156+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:02.989777+00:00"
+      "checked_utc": "2026-11-30T13:50:03.662687+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:15.780157+00:00"
+      "checked_utc": "2026-11-30T13:50:15.640341+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:23.794989+00:00"
+      "checked_utc": "2026-11-30T13:50:23.738889+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:24.270727+00:00"
+      "checked_utc": "2026-11-30T13:50:24.218287+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:25.315472+00:00"
+      "checked_utc": "2026-11-30T13:50:25.305978+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:26.352411+00:00"
+      "checked_utc": "2026-11-30T13:50:26.232441+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:27.116204+00:00"
+      "checked_utc": "2026-11-30T13:50:26.945658+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:31.232397+00:00"
+      "checked_utc": "2026-11-30T13:50:28.312130+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:31.372239+00:00"
+      "checked_utc": "2026-11-30T13:50:28.357977+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-30T13:45:31.932356+00:00"
+      "checked_utc": "2026-11-30T13:50:28.927243+00:00"
     }
   },
   "source_warnings": [
@@ -150,6 +150,13 @@
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6.8 | 8 km SW of Julián Grajales, Mexico | Depth: 112.4 km | UTC: 2026-11-30 13:35:59+00:00 | Source: USGS",
       "detected_utc": "2026-11-30T13:45:31.932535+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pt26334002",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE UPDATE] M6.8 | 8 km SW of Julián Grajales, Mexico | Depth: 112.4 km | UTC: 2026-11-30 13:35:59+00:00 | Source: USGS",
+      "detected_utc": "2026-11-30T13:50:28.927594+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pt26334002",
       "source_link_type": "report"
     }
