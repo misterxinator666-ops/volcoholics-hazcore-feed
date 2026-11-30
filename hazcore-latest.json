@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-11-30T16:15:34.746816+00:00",
+  "generated_utc": "2026-11-30T16:20:33.770731+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:07.839749+00:00"
+      "checked_utc": "2026-11-30T16:20:06.871878+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:20.555922+00:00"
+      "checked_utc": "2026-11-30T16:20:19.979943+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:29.055394+00:00"
+      "checked_utc": "2026-11-30T16:20:28.231264+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:29.389211+00:00"
+      "checked_utc": "2026-11-30T16:20:28.549111+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:30.389142+00:00"
+      "checked_utc": "2026-11-30T16:20:29.576349+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:31.468037+00:00"
+      "checked_utc": "2026-11-30T16:20:30.136083+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:32.216123+00:00"
+      "checked_utc": "2026-11-30T16:20:30.894051+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:33.786014+00:00"
+      "checked_utc": "2026-11-30T16:20:32.836454+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:34.142817+00:00"
+      "checked_utc": "2026-11-30T16:20:32.996962+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-30T16:15:34.736628+00:00"
+      "checked_utc": "2026-11-30T16:20:33.761565+00:00"
     }
   },
   "source_warnings": [
@@ -173,6 +173,13 @@
       "detected_utc": "2026-11-30T14:05:29.840170+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
       "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Tambora | 2026-11-30T15:07:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-11-30T16:20:33.761774+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
