@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-11-30T05:30:39.560020+00:00",
+  "generated_utc": "2026-11-30T05:35:36.497678+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:12.722868+00:00"
+      "checked_utc": "2026-11-30T05:35:09.969997+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:25.556710+00:00"
+      "checked_utc": "2026-11-30T05:35:22.723845+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:33.707758+00:00"
+      "checked_utc": "2026-11-30T05:35:30.918816+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:34.871205+00:00"
+      "checked_utc": "2026-11-30T05:35:31.653161+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:35.909849+00:00"
+      "checked_utc": "2026-11-30T05:35:32.731053+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:36.594366+00:00"
+      "checked_utc": "2026-11-30T05:35:33.338864+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:37.447890+00:00"
+      "checked_utc": "2026-11-30T05:35:34.176680+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:38.783862+00:00"
+      "checked_utc": "2026-11-30T05:35:35.706118+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:38.980403+00:00"
+      "checked_utc": "2026-11-30T05:35:35.893753+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-11-30T05:30:39.558262+00:00"
+      "checked_utc": "2026-11-30T05:35:36.496326+00:00"
     }
   },
   "source_warnings": [
@@ -95,6 +95,13 @@
       "message": "[EARTHQUAKE UPDATE] M6 | 287 km ESE of Attu Station, Alaska | Depth: 10 km | UTC: 2026-11-30 03:12:50.907000+00:00 | Source: USGS",
       "detected_utc": "2026-11-30T05:20:36.776137+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.5 | 274 km SSE of Attu Station, Alaska | Depth: 31 km | UTC: 2026-11-30 05:21:50+00:00 | Source: USGS",
+      "detected_utc": "2026-11-30T05:35:36.496903+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpauwe",
       "source_link_type": "report"
     }
   ],
