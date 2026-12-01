@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-01T03:20:28.799407+00:00",
+  "generated_utc": "2026-12-01T03:25:27.378726+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:06.373172+00:00"
+      "checked_utc": "2026-12-01T03:25:04.499918+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:16.981164+00:00"
+      "checked_utc": "2026-12-01T03:25:15.323882+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:23.003529+00:00"
+      "checked_utc": "2026-12-01T03:25:21.433156+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:23.527619+00:00"
+      "checked_utc": "2026-12-01T03:25:21.755210+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:24.577968+00:00"
+      "checked_utc": "2026-12-01T03:25:22.747477+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:25.374920+00:00"
+      "checked_utc": "2026-12-01T03:25:23.455435+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:26.109492+00:00"
+      "checked_utc": "2026-12-01T03:25:24.299416+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:27.644066+00:00"
+      "checked_utc": "2026-12-01T03:25:26.043931+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:28.116115+00:00"
+      "checked_utc": "2026-12-01T03:25:26.890890+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-01T03:20:28.798267+00:00"
+      "checked_utc": "2026-12-01T03:25:27.377340+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE PRIORITY] M7.5 | 293 km ESE of Attu Station, Alaska | Depth: 31 km | UTC: 2026-11-30 03:07:45+00:00 | Source: USGS",
-      "detected_utc": "2026-11-30T03:20:37.081944+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpaoox",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE PRIORITY] M7.4 | 295 km ESE of Attu Station, Alaska | Depth: 10 km | UTC: 2026-11-30 03:07:41.480000+00:00 | Source: USGS",
