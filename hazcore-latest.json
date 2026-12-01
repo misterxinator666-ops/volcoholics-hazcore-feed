@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-01T14:05:28.050542+00:00",
+  "generated_utc": "2026-12-01T14:10:28.348684+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:06.959668+00:00"
+      "checked_utc": "2026-12-01T14:10:06.212096+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:17.555130+00:00"
+      "checked_utc": "2026-12-01T14:10:17.228012+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:23.554997+00:00"
+      "checked_utc": "2026-12-01T14:10:23.224000+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:23.919580+00:00"
+      "checked_utc": "2026-12-01T14:10:23.812331+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:25.013808+00:00"
+      "checked_utc": "2026-12-01T14:10:24.872078+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:25.728205+00:00"
+      "checked_utc": "2026-12-01T14:10:25.517649+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:26.462700+00:00"
+      "checked_utc": "2026-12-01T14:10:26.264002+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:27.527909+00:00"
+      "checked_utc": "2026-12-01T14:10:27.425864+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:27.763032+00:00"
+      "checked_utc": "2026-12-01T14:10:27.826373+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-01T14:05:28.039669+00:00"
+      "checked_utc": "2026-12-01T14:10:28.340367+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE UPDATE] M6.8 | 8 km WNW of Nuevo México, Mexico | Depth: 145.107 km | UTC: 2026-11-30 13:36:01.655000+00:00 | Source: USGS",
-      "detected_utc": "2026-11-30T14:05:29.840170+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Tambora | 2026-11-30T15:07:00+00:00 | activity_increase | Source: PVMBG",
