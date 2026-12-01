@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-01T18:50:29.247561+00:00",
+  "generated_utc": "2026-12-01T18:55:27.354183+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:07.069607+00:00"
+      "checked_utc": "2026-12-01T18:55:05.993936+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:18.612053+00:00"
+      "checked_utc": "2026-12-01T18:55:17.023318+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:24.188292+00:00"
+      "checked_utc": "2026-12-01T18:55:22.434897+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:24.730727+00:00"
+      "checked_utc": "2026-12-01T18:55:23.080947+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:25.701363+00:00"
+      "checked_utc": "2026-12-01T18:55:24.040691+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:26.245100+00:00"
+      "checked_utc": "2026-12-01T18:55:24.867802+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:27.008502+00:00"
+      "checked_utc": "2026-12-01T18:55:25.625532+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:28.422269+00:00"
+      "checked_utc": "2026-12-01T18:55:26.623538+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:28.664467+00:00"
+      "checked_utc": "2026-12-01T18:55:26.676549+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-01T18:50:29.238731+00:00"
+      "checked_utc": "2026-12-01T18:55:27.346252+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE SIGNIFICANT] M4.78 | 18 km SE of Silver Springs, Nevada | Depth: 8.1433 km | UTC: 2026-11-30 18:01:30.621000+00:00 | Source: USGS",
-      "detected_utc": "2026-11-30T18:50:32.109175+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Dempo | 2026-11-30T22:51:00+00:00 | activity_increase | Source: PVMBG",
