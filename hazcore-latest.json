@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-01T10:20:28.443153+00:00",
+  "generated_utc": "2026-12-01T10:25:25.104013+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:07.096586+00:00"
+      "checked_utc": "2026-12-01T10:25:04.284753+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:17.296793+00:00"
+      "checked_utc": "2026-12-01T10:25:14.376858+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:23.138071+00:00"
+      "checked_utc": "2026-12-01T10:25:20.300059+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:23.732683+00:00"
+      "checked_utc": "2026-12-01T10:25:20.641197+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:24.776950+00:00"
+      "checked_utc": "2026-12-01T10:25:21.677660+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:25.800548+00:00"
+      "checked_utc": "2026-12-01T10:25:22.344407+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:26.576136+00:00"
+      "checked_utc": "2026-12-01T10:25:23.087011+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:27.604449+00:00"
+      "checked_utc": "2026-12-01T10:25:24.330368+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:27.871266+00:00"
+      "checked_utc": "2026-12-01T10:25:24.496834+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-01T10:20:28.435470+00:00"
+      "checked_utc": "2026-12-01T10:25:25.096258+00:00"
     }
   },
   "source_warnings": [
@@ -159,6 +159,13 @@
       "detected_utc": "2026-12-01T08:50:27.195632+00:00",
       "source_url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261201082540.pdf",
       "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Iya | 2026-12-01T09:16:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-01T10:25:25.096518+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
