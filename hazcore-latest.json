@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-02T15:45:28.772228+00:00",
+  "generated_utc": "2026-12-02T15:50:31.361641+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:06.181970+00:00"
+      "checked_utc": "2026-12-02T15:50:07.471831+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:18.050047+00:00"
+      "checked_utc": "2026-12-02T15:50:20.044790+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:23.967740+00:00"
+      "checked_utc": "2026-12-02T15:50:25.987975+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:24.557201+00:00"
+      "checked_utc": "2026-12-02T15:50:26.699493+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:25.195410+00:00"
+      "checked_utc": "2026-12-02T15:50:27.775111+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:25.766655+00:00"
+      "checked_utc": "2026-12-02T15:50:28.351243+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:26.551399+00:00"
+      "checked_utc": "2026-12-02T15:50:29.174676+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:27.919750+00:00"
+      "checked_utc": "2026-12-02T15:50:30.236428+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:27.987996+00:00"
+      "checked_utc": "2026-12-02T15:50:30.310243+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-02T15:45:28.770967+00:00"
+      "checked_utc": "2026-12-02T15:50:31.360518+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-01T15:43:48 | 2026-12-01 15:43:48 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
-      "detected_utc": "2026-12-01T15:50:28.618794+00:00",
-      "source_url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261201154114.pdf",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[VOLCANO HVO] Kilauea | 2026-12-01 | YELLOW / ADVISORY | Source: USGS-HVO",
