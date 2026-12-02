@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-02T10:20:25.188783+00:00",
+  "generated_utc": "2026-12-02T10:25:25.710077+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:05.242428+00:00"
+      "checked_utc": "2026-12-02T10:25:04.978640+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:15.930816+00:00"
+      "checked_utc": "2026-12-02T10:25:15.780289+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:20.966376+00:00"
+      "checked_utc": "2026-12-02T10:25:20.969846+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:21.333522+00:00"
+      "checked_utc": "2026-12-02T10:25:21.277503+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:22.313606+00:00"
+      "checked_utc": "2026-12-02T10:25:22.270522+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:22.869657+00:00"
+      "checked_utc": "2026-12-02T10:25:22.817239+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:23.628787+00:00"
+      "checked_utc": "2026-12-02T10:25:23.578211+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:24.614920+00:00"
+      "checked_utc": "2026-12-02T10:25:24.909554+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:24.671878+00:00"
+      "checked_utc": "2026-12-02T10:25:25.053137+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-02T10:20:25.187691+00:00"
+      "checked_utc": "2026-12-02T10:25:25.709110+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[PVMBG YELLOW] Iya | 2026-12-01T09:16:00+00:00 | activity_increase | Source: PVMBG",
-      "detected_utc": "2026-12-01T10:25:25.096518+00:00",
-      "source_url": "https://magma.esdm.go.id/v1/vona/",
-      "source_link_type": "source"
-    },
     {
       "type": "volcano",
       "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-01T15:43:48 | 2026-12-01 15:43:48 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
