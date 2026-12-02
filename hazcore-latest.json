@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-02T03:00:34.211407+00:00",
+  "generated_utc": "2026-12-02T03:05:28.860439+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:10.620512+00:00"
+      "checked_utc": "2026-12-02T03:05:05.597703+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:22.938325+00:00"
+      "checked_utc": "2026-12-02T03:05:17.746089+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:28.817967+00:00"
+      "checked_utc": "2026-12-02T03:05:23.523064+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:29.706903+00:00"
+      "checked_utc": "2026-12-02T03:05:23.871754+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:30.808171+00:00"
+      "checked_utc": "2026-12-02T03:05:24.907613+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:31.853331+00:00"
+      "checked_utc": "2026-12-02T03:05:25.905080+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:32.652659+00:00"
+      "checked_utc": "2026-12-02T03:05:26.729043+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:33.652581+00:00"
+      "checked_utc": "2026-12-02T03:05:27.966367+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:33.821284+00:00"
+      "checked_utc": "2026-12-02T03:05:28.124168+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-02T03:00:34.203779+00:00"
+      "checked_utc": "2026-12-02T03:05:28.859302+00:00"
     }
   },
   "source_warnings": [],
@@ -100,6 +100,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-12-01 | YELLOW / ADVISORY | Source: USGS-HVO",
       "detected_utc": "2026-12-01T17:40:28.074278+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-01T17:02:05+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.3 | 29 km WSW of Nanwalek, Alaska | Depth: 63.5 km | UTC: 2026-12-02 02:57:25.962000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-02T03:05:28.859745+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
       "source_link_type": "report"
     }
   ],
