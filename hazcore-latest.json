@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-02T05:10:27.928033+00:00",
+  "generated_utc": "2026-12-02T05:15:28.549314+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:06.868246+00:00"
+      "checked_utc": "2026-12-02T05:15:06.969426+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:17.609517+00:00"
+      "checked_utc": "2026-12-02T05:15:18.152409+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:22.663658+00:00"
+      "checked_utc": "2026-12-02T05:15:23.741435+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:23.349250+00:00"
+      "checked_utc": "2026-12-02T05:15:24.137572+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:24.416852+00:00"
+      "checked_utc": "2026-12-02T05:15:25.234119+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:25.078371+00:00"
+      "checked_utc": "2026-12-02T05:15:25.831612+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:25.865186+00:00"
+      "checked_utc": "2026-12-02T05:15:26.646381+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:27.016436+00:00"
+      "checked_utc": "2026-12-02T05:15:27.701623+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:27.362697+00:00"
+      "checked_utc": "2026-12-02T05:15:28.058127+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:10:27.925233+00:00"
+      "checked_utc": "2026-12-02T05:15:28.543528+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[PVMBG YELLOW] Tambora | 2026-12-01T04:11:00+00:00 | activity_increase | Source: PVMBG",
-      "detected_utc": "2026-12-01T05:15:28.009006+00:00",
-      "source_url": "https://magma.esdm.go.id/v1/vona/",
-      "source_link_type": "source"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Gamkonora | 2026-12-01T03:29:00+00:00 | activity_increase | Source: PVMBG",
@@ -107,6 +100,13 @@
       "message": "[EARTHQUAKE UPDATE] M5.2 | 33 km WSW of Nanwalek, Alaska | Depth: 69.7 km | UTC: 2026-12-02 02:57:25.806000+00:00 | Source: USGS",
       "detected_utc": "2026-12-02T03:15:28.527335+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M4.8 | 7 km NW of Point MacKenzie, Alaska | Depth: 26.7 km | UTC: 2026-12-02 05:09:14.553000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-02T05:15:28.548383+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
       "source_link_type": "report"
     }
   ],
