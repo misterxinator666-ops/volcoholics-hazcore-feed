@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-02T05:35:25.233700+00:00",
+  "generated_utc": "2026-12-02T05:40:26.297736+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:04.693614+00:00"
+      "checked_utc": "2026-12-02T05:40:06.065258+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:15.409247+00:00"
+      "checked_utc": "2026-12-02T05:40:16.676176+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:20.569090+00:00"
+      "checked_utc": "2026-12-02T05:40:21.761228+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:21.176564+00:00"
+      "checked_utc": "2026-12-02T05:40:22.278250+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:22.150641+00:00"
+      "checked_utc": "2026-12-02T05:40:23.339909+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:22.873780+00:00"
+      "checked_utc": "2026-12-02T05:40:23.926695+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:23.543506+00:00"
+      "checked_utc": "2026-12-02T05:40:24.686870+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:24.513045+00:00"
+      "checked_utc": "2026-12-02T05:40:25.655001+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:24.663524+00:00"
+      "checked_utc": "2026-12-02T05:40:25.719644+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-02T05:35:25.226117+00:00"
+      "checked_utc": "2026-12-02T05:40:26.285896+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[PVMBG YELLOW] Gamkonora | 2026-12-01T03:29:00+00:00 | activity_increase | Source: PVMBG",
-      "detected_utc": "2026-12-01T05:35:26.482729+00:00",
-      "source_url": "https://magma.esdm.go.id/v1/vona/",
-      "source_link_type": "source"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Sinabung | 2026-12-01T06:07:00+00:00 | activity_increase | Source: PVMBG",
