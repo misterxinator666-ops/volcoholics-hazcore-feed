@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-03T05:15:26.831020+00:00",
+  "generated_utc": "2026-12-03T05:20:27.407722+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:05.960487+00:00"
+      "checked_utc": "2026-12-03T05:20:06.958724+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:16.304465+00:00"
+      "checked_utc": "2026-12-03T05:20:17.890374+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:21.340037+00:00"
+      "checked_utc": "2026-12-03T05:20:22.776777+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:21.795343+00:00"
+      "checked_utc": "2026-12-03T05:20:23.162265+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:22.823578+00:00"
+      "checked_utc": "2026-12-03T05:20:24.183332+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:24.160196+00:00"
+      "checked_utc": "2026-12-03T05:20:24.800133+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:24.892252+00:00"
+      "checked_utc": "2026-12-03T05:20:25.589380+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:26.295721+00:00"
+      "checked_utc": "2026-12-03T05:20:26.985685+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:26.446675+00:00"
+      "checked_utc": "2026-12-03T05:20:27.061056+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-03T05:15:26.829954+00:00"
+      "checked_utc": "2026-12-03T05:20:27.398617+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE PRIORITY] M4.8 | 7 km NW of Point MacKenzie, Alaska | Depth: 26.7 km | UTC: 2026-12-02 05:09:14.553000+00:00 | Source: USGS",
-      "detected_utc": "2026-12-02T05:15:28.548383+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE UPDATE] M4.8 | 9 km NW of Point MacKenzie, Alaska | Depth: 38.1 km | UTC: 2026-12-02 05:09:15.116000+00:00 | Source: USGS",
