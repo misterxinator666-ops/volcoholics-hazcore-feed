@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-03T23:35:27.288954+00:00",
+  "generated_utc": "2026-12-03T23:40:29.521864+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:04.654755+00:00"
+      "checked_utc": "2026-12-03T23:40:05.958898+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:16.135707+00:00"
+      "checked_utc": "2026-12-03T23:40:17.714543+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:22.611769+00:00"
+      "checked_utc": "2026-12-03T23:40:24.112836+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:22.882080+00:00"
+      "checked_utc": "2026-12-03T23:40:24.462206+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:23.985938+00:00"
+      "checked_utc": "2026-12-03T23:40:25.587849+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:24.537031+00:00"
+      "checked_utc": "2026-12-03T23:40:26.351861+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:25.347063+00:00"
+      "checked_utc": "2026-12-03T23:40:27.253286+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:26.365933+00:00"
+      "checked_utc": "2026-12-03T23:40:29.105674+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:26.431109+00:00"
+      "checked_utc": "2026-12-03T23:40:29.161931+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-03T23:35:27.287927+00:00"
+      "checked_utc": "2026-12-03T23:40:29.520878+00:00"
     }
   },
   "source_warnings": [
@@ -96,6 +96,13 @@
       "detected_utc": "2026-12-03T19:30:32.866693+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-03T18:06:14+00:00",
       "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Lokon | 2026-12-03T22:37:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-03T23:40:29.521079+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
