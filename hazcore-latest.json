@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-03T03:05:26.658020+00:00",
+  "generated_utc": "2026-12-03T03:10:28.919352+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:06.005436+00:00"
+      "checked_utc": "2026-12-03T03:10:07.482349+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:16.530006+00:00"
+      "checked_utc": "2026-12-03T03:10:18.318408+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:21.863098+00:00"
+      "checked_utc": "2026-12-03T03:10:23.517990+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:22.331071+00:00"
+      "checked_utc": "2026-12-03T03:10:24.179155+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:23.373191+00:00"
+      "checked_utc": "2026-12-03T03:10:25.274586+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:24.000707+00:00"
+      "checked_utc": "2026-12-03T03:10:25.857312+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:24.692070+00:00"
+      "checked_utc": "2026-12-03T03:10:26.690239+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:25.843567+00:00"
+      "checked_utc": "2026-12-03T03:10:28.122018+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:25.997583+00:00"
+      "checked_utc": "2026-12-03T03:10:28.175604+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-03T03:05:26.656980+00:00"
+      "checked_utc": "2026-12-03T03:10:28.918508+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE PRIORITY] M5.3 | 29 km WSW of Nanwalek, Alaska | Depth: 63.5 km | UTC: 2026-12-02 02:57:25.962000+00:00 | Source: USGS",
-      "detected_utc": "2026-12-02T03:05:28.859745+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE UPDATE] M5.2 | 33 km WSW of Nanwalek, Alaska | Depth: 69.7 km | UTC: 2026-12-02 02:57:25.806000+00:00 | Source: USGS",
