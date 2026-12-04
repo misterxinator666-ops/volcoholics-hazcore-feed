@@ -1,53 +1,50 @@
 {
-  "generated_utc": "2026-12-04T13:16:11.300053+00:00",
+  "generated_utc": "2026-12-04T13:20:51.311064+00:00",
   "status": "ok",
-  "coverage_status": "degraded",
+  "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:15:19.092893+00:00"
+      "checked_utc": "2026-12-04T13:20:27.289089+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:15:30.739555+00:00"
+      "checked_utc": "2026-12-04T13:20:39.589107+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:15:37.224226+00:00"
+      "checked_utc": "2026-12-04T13:20:46.073846+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:15:37.723824+00:00"
+      "checked_utc": "2026-12-04T13:20:46.751863+00:00"
     },
     "INGV-OV": {
-      "status": "unavailable",
-      "error": "URLError",
-      "checked_utc": "2026-12-04T13:16:07.782841+00:00"
+      "status": "completed",
+      "checked_utc": "2026-12-04T13:20:47.763534+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:16:08.651863+00:00"
+      "checked_utc": "2026-12-04T13:20:48.334526+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:16:09.547693+00:00"
+      "checked_utc": "2026-12-04T13:20:49.160823+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:16:10.570176+00:00"
+      "checked_utc": "2026-12-04T13:20:50.349972+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:16:10.648553+00:00"
+      "checked_utc": "2026-12-04T13:20:51.138966+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-04T13:16:11.298285+00:00"
+      "checked_utc": "2026-12-04T13:20:51.310011+00:00"
     }
   },
-  "source_warnings": [
-    "Warning: INGV-OV unavailable: <urlopen error timed out>"
-  ],
+  "source_warnings": [],
   "alerts": [
     {
       "type": "volcano",
