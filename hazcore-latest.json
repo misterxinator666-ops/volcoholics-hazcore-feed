@@ -1,52 +1,50 @@
 {
-  "generated_utc": "2026-12-04T00:00:41.173143+00:00",
+  "generated_utc": "2026-12-04T00:05:31.799608+00:00",
   "status": "ok",
-  "coverage_status": "degraded",
+  "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:15.961363+00:00"
+      "checked_utc": "2026-12-04T00:05:06.086620+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:27.818198+00:00"
+      "checked_utc": "2026-12-04T00:05:18.534126+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:34.839593+00:00"
+      "checked_utc": "2026-12-04T00:05:26.220874+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:36.068782+00:00"
+      "checked_utc": "2026-12-04T00:05:26.832004+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:37.273280+00:00"
+      "checked_utc": "2026-12-04T00:05:27.973095+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:38.009588+00:00"
+      "checked_utc": "2026-12-04T00:05:28.596245+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:38.973256+00:00"
+      "checked_utc": "2026-12-04T00:05:29.458079+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:40.630111+00:00"
+      "checked_utc": "2026-12-04T00:05:30.789535+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:40.814341+00:00"
+      "checked_utc": "2026-12-04T00:05:31.202474+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-04T00:00:41.167262+00:00"
+      "checked_utc": "2026-12-04T00:05:31.796010+00:00"
     }
   },
-  "source_warnings": [
-    "Warning: could not fetch NMI notices: Expecting value: line 1 column 1 (char 0)"
-  ],
+  "source_warnings": [],
   "alerts": [
     {
       "type": "volcano",
