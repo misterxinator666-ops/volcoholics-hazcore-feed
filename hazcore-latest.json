@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-04T07:55:30.100176+00:00",
+  "generated_utc": "2026-12-04T08:00:51.631348+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:08.264739+00:00"
+      "checked_utc": "2026-12-04T08:00:26.530999+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:19.166305+00:00"
+      "checked_utc": "2026-12-04T08:00:38.962305+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:25.149094+00:00"
+      "checked_utc": "2026-12-04T08:00:44.998233+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:25.635704+00:00"
+      "checked_utc": "2026-12-04T08:00:46.198426+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:26.727503+00:00"
+      "checked_utc": "2026-12-04T08:00:47.354855+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:27.328922+00:00"
+      "checked_utc": "2026-12-04T08:00:48.540242+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:28.205583+00:00"
+      "checked_utc": "2026-12-04T08:00:49.552177+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:29.375647+00:00"
+      "checked_utc": "2026-12-04T08:00:50.785644+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:29.438391+00:00"
+      "checked_utc": "2026-12-04T08:00:51.248770+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-04T07:55:30.099009+00:00"
+      "checked_utc": "2026-12-04T08:00:51.620548+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-03T07:51:02 | 2026-12-03 07:51:02 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
-      "detected_utc": "2026-12-03T08:00:33.961757+00:00",
-      "source_url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261203074825.pdf",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE PRIORITY] M5.6 | 275 km WSW of Adak, Alaska | Depth: 14 km | UTC: 2026-12-03 10:59:49+00:00 | Source: USGS",
