@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-04T22:40:43.069490+00:00",
+  "generated_utc": "2026-12-04T22:45:35.003814+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:18.326842+00:00"
+      "checked_utc": "2026-12-04T22:45:12.658101+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:30.084252+00:00"
+      "checked_utc": "2026-12-04T22:45:24.745701+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:36.670104+00:00"
+      "checked_utc": "2026-12-04T22:45:29.924273+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:37.466195+00:00"
+      "checked_utc": "2026-12-04T22:45:30.241927+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:38.544320+00:00"
+      "checked_utc": "2026-12-04T22:45:31.338012+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:39.980741+00:00"
+      "checked_utc": "2026-12-04T22:45:31.876067+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:40.890397+00:00"
+      "checked_utc": "2026-12-04T22:45:32.727958+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:42.265324+00:00"
+      "checked_utc": "2026-12-04T22:45:33.908315+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:42.713099+00:00"
+      "checked_utc": "2026-12-04T22:45:34.258885+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-04T22:40:43.068485+00:00"
+      "checked_utc": "2026-12-04T22:45:35.002195+00:00"
     }
   },
   "source_warnings": [],
@@ -71,6 +71,13 @@
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6.4 | Fiji region | Depth: 575.302 km | UTC: 2026-12-04 22:15:57.478000+00:00 | Source: USGS",
       "detected_utc": "2026-12-04T22:35:35.724621+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE UPDATE] M6.4 | Fiji region | Depth: 575.302 km | UTC: 2026-12-04 22:15:57.478000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-04T22:45:35.002468+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
       "source_link_type": "report"
     }
