@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-04T19:25:37.054341+00:00",
+  "generated_utc": "2026-12-04T19:30:52.293038+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:12.773302+00:00"
+      "checked_utc": "2026-12-04T19:30:27.769439+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:25.631538+00:00"
+      "checked_utc": "2026-12-04T19:30:40.623512+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:31.949794+00:00"
+      "checked_utc": "2026-12-04T19:30:47.695257+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:32.262443+00:00"
+      "checked_utc": "2026-12-04T19:30:48.074707+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:33.355898+00:00"
+      "checked_utc": "2026-12-04T19:30:49.094526+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:33.971306+00:00"
+      "checked_utc": "2026-12-04T19:30:49.678614+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:34.884183+00:00"
+      "checked_utc": "2026-12-04T19:30:50.554099+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:36.480172+00:00"
+      "checked_utc": "2026-12-04T19:30:51.567869+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:36.663592+00:00"
+      "checked_utc": "2026-12-04T19:30:52.022765+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-04T19:25:37.053439+00:00"
+      "checked_utc": "2026-12-04T19:30:52.292132+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-03 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-03T19:30:32.866693+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-03T18:06:14+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Lokon | 2026-12-03T22:37:00+00:00 | activity_increase | Source: PVMBG",
