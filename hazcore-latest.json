@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-05T18:45:39.990329+00:00",
+  "generated_utc": "2026-12-05T18:50:50.384466+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:18.463289+00:00"
+      "checked_utc": "2026-12-05T18:50:21.149436+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:28.550180+00:00"
+      "checked_utc": "2026-12-05T18:50:30.808937+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:34.454862+00:00"
+      "checked_utc": "2026-12-05T18:50:36.582652+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:35.541011+00:00"
+      "checked_utc": "2026-12-05T18:50:37.268779+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:36.734087+00:00"
+      "checked_utc": "2026-12-05T18:50:38.411257+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:37.292433+00:00"
+      "checked_utc": "2026-12-05T18:50:39.933495+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:38.069393+00:00"
+      "checked_utc": "2026-12-05T18:50:47.973394+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:39.247597+00:00"
+      "checked_utc": "2026-12-05T18:50:48.967154+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:39.602673+00:00"
+      "checked_utc": "2026-12-05T18:50:49.686056+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:45:39.989390+00:00"
+      "checked_utc": "2026-12-05T18:50:50.383460+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-04 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-04T18:50:45.662413+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-04T18:09:52+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6.4 | Fiji region | Depth: 575.302 km | UTC: 2026-12-04 22:15:57.478000+00:00 | Source: USGS",
