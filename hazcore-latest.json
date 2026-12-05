@@ -1,53 +1,50 @@
 {
-  "generated_utc": "2026-12-05T09:05:51.953738+00:00",
+  "generated_utc": "2026-12-05T09:10:33.950510+00:00",
   "status": "ok",
-  "coverage_status": "degraded",
+  "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:11.958460+00:00"
+      "checked_utc": "2026-12-05T09:10:12.994053+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:23.294523+00:00"
+      "checked_utc": "2026-12-05T09:10:23.971748+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:28.078918+00:00"
+      "checked_utc": "2026-12-05T09:10:29.010132+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:28.391378+00:00"
+      "checked_utc": "2026-12-05T09:10:29.389269+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:29.258052+00:00"
+      "checked_utc": "2026-12-05T09:10:30.398708+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:29.846831+00:00"
+      "checked_utc": "2026-12-05T09:10:30.988105+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:30.627917+00:00"
+      "checked_utc": "2026-12-05T09:10:31.800180+00:00"
     },
     "PVMBG": {
-      "status": "unavailable",
-      "error": "URLError",
-      "checked_utc": "2026-12-05T09:05:50.663289+00:00"
+      "status": "completed",
+      "checked_utc": "2026-12-05T09:10:33.327882+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:51.155587+00:00"
+      "checked_utc": "2026-12-05T09:10:33.786360+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-05T09:05:51.952685+00:00"
+      "checked_utc": "2026-12-05T09:10:33.949662+00:00"
     }
   },
-  "source_warnings": [
-    "Warning: PVMBG unavailable: <urlopen error [Errno -2] Name or service not known>"
-  ],
+  "source_warnings": [],
   "alerts": [
     {
       "type": "volcano",
