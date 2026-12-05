@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-05T06:15:39.955144+00:00",
+  "generated_utc": "2026-12-05T06:20:40.705460+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:17.652973+00:00"
+      "checked_utc": "2026-12-05T06:20:19.409598+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:28.661962+00:00"
+      "checked_utc": "2026-12-05T06:20:29.478490+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:34.477568+00:00"
+      "checked_utc": "2026-12-05T06:20:35.306704+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:35.339100+00:00"
+      "checked_utc": "2026-12-05T06:20:35.804408+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:36.337074+00:00"
+      "checked_utc": "2026-12-05T06:20:36.827001+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:37.378440+00:00"
+      "checked_utc": "2026-12-05T06:20:37.884088+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:38.189548+00:00"
+      "checked_utc": "2026-12-05T06:20:38.678219+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:39.212639+00:00"
+      "checked_utc": "2026-12-05T06:20:39.726622+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:39.379342+00:00"
+      "checked_utc": "2026-12-05T06:20:40.350785+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-05T06:15:39.954225+00:00"
+      "checked_utc": "2026-12-05T06:20:40.704518+00:00"
     }
   },
   "source_warnings": [],
@@ -78,6 +78,13 @@
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6.1 | southern East Pacific Rise | Depth: 10 km | UTC: 2026-12-05 05:49:35.649000+00:00 | Source: USGS",
       "detected_utc": "2026-12-05T06:15:39.954432+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE UPDATE] M6.1 | southern East Pacific Rise | Depth: 10 km | UTC: 2026-12-05 05:49:35.649000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-05T06:20:40.704759+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
       "source_link_type": "report"
     }
