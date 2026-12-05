@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-05T18:05:34.196623+00:00",
+  "generated_utc": "2026-12-05T18:10:42.380544+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:12.762109+00:00"
+      "checked_utc": "2026-12-05T18:10:20.732250+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:24.336066+00:00"
+      "checked_utc": "2026-12-05T18:10:31.740190+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:29.206761+00:00"
+      "checked_utc": "2026-12-05T18:10:37.677627+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:29.494324+00:00"
+      "checked_utc": "2026-12-05T18:10:38.366879+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:30.506203+00:00"
+      "checked_utc": "2026-12-05T18:10:39.342752+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:31.144877+00:00"
+      "checked_utc": "2026-12-05T18:10:39.915183+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:31.981446+00:00"
+      "checked_utc": "2026-12-05T18:10:40.742647+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:33.414257+00:00"
+      "checked_utc": "2026-12-05T18:10:41.743764+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:33.762579+00:00"
+      "checked_utc": "2026-12-05T18:10:42.209344+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-05T18:05:34.194976+00:00"
+      "checked_utc": "2026-12-05T18:10:42.379390+00:00"
     }
   },
   "source_warnings": [],
@@ -79,6 +79,13 @@
       "message": "[EARTHQUAKE UPDATE] M6.1 | southern East Pacific Rise | Depth: 10 km | UTC: 2026-12-05 05:49:35.649000+00:00 | Source: USGS",
       "detected_utc": "2026-12-05T06:20:40.704759+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+      "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[VOLCANO HVO] Kilauea | 2026-12-05 | YELLOW / ADVISORY | Source: USGS-HVO",
+      "detected_utc": "2026-12-05T18:10:42.379640+00:00",
+      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-05T17:38:27+00:00",
       "source_link_type": "report"
     }
   ],
