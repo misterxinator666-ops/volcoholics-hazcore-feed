@@ -1,53 +1,50 @@
 {
-  "generated_utc": "2026-12-06T20:20:43.950804+00:00",
+  "generated_utc": "2026-12-06T20:25:41.430858+00:00",
   "status": "ok",
-  "coverage_status": "degraded",
+  "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:18.218787+00:00"
+      "checked_utc": "2026-12-06T20:25:17.729569+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:30.110730+00:00"
+      "checked_utc": "2026-12-06T20:25:29.798679+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:36.510545+00:00"
+      "checked_utc": "2026-12-06T20:25:35.681965+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:37.522171+00:00"
+      "checked_utc": "2026-12-06T20:25:36.434238+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:38.633152+00:00"
+      "checked_utc": "2026-12-06T20:25:37.505935+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:39.245677+00:00"
+      "checked_utc": "2026-12-06T20:25:38.294517+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:40.008446+00:00"
+      "checked_utc": "2026-12-06T20:25:39.047889+00:00"
     },
     "PVMBG": {
-      "status": "unavailable",
-      "error": "HTTPError",
-      "checked_utc": "2026-12-06T20:20:43.027246+00:00"
+      "status": "completed",
+      "checked_utc": "2026-12-06T20:25:40.429453+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:43.587425+00:00"
+      "checked_utc": "2026-12-06T20:25:40.801272+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-06T20:20:43.943098+00:00"
+      "checked_utc": "2026-12-06T20:25:41.429065+00:00"
     }
   },
-  "source_warnings": [
-    "Warning: PVMBG unavailable: HTTP Error 500: Internal Server Error"
-  ],
+  "source_warnings": [],
   "alerts": [
     {
       "type": "volcano",
