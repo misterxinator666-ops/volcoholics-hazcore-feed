@@ -1,50 +1,52 @@
 {
-  "generated_utc": "2026-12-07T12:30:54.941056+00:00",
+  "generated_utc": "2026-12-07T12:35:59.367988+00:00",
   "status": "ok",
-  "coverage_status": "normal",
+  "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:29.730315+00:00"
+      "checked_utc": "2026-12-07T12:35:17.437354+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:43.270564+00:00"
+      "checked_utc": "2026-12-07T12:35:48.454476+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:49.867244+00:00"
+      "checked_utc": "2026-12-07T12:35:54.553035+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:50.398315+00:00"
+      "checked_utc": "2026-12-07T12:35:55.130700+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:51.462684+00:00"
+      "checked_utc": "2026-12-07T12:35:56.066148+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:52.081330+00:00"
+      "checked_utc": "2026-12-07T12:35:56.697346+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:52.900955+00:00"
+      "checked_utc": "2026-12-07T12:35:57.442597+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:54.265192+00:00"
+      "checked_utc": "2026-12-07T12:35:58.439575+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:54.754873+00:00"
+      "checked_utc": "2026-12-07T12:35:58.794791+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-07T12:30:54.939703+00:00"
+      "checked_utc": "2026-12-07T12:35:59.366822+00:00"
     }
   },
-  "source_warnings": [],
+  "source_warnings": [
+    "Warning: could not fetch CALVO notices: The read operation timed out"
+  ],
   "alerts": [
     {
       "type": "volcano",
