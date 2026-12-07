@@ -1,58 +1,51 @@
 {
-  "generated_utc": "2026-12-07T19:00:51.769692+00:00",
+  "generated_utc": "2026-12-07T19:05:39.813785+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:28.538123+00:00"
+      "checked_utc": "2026-12-07T19:05:18.726144+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:40.206579+00:00"
+      "checked_utc": "2026-12-07T19:05:29.299713+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:46.150020+00:00"
+      "checked_utc": "2026-12-07T19:05:35.115182+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:46.528106+00:00"
+      "checked_utc": "2026-12-07T19:05:35.821567+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:47.650237+00:00"
+      "checked_utc": "2026-12-07T19:05:36.844885+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:49.016044+00:00"
+      "checked_utc": "2026-12-07T19:05:37.443075+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:49.851952+00:00"
+      "checked_utc": "2026-12-07T19:05:38.212495+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:50.901531+00:00"
+      "checked_utc": "2026-12-07T19:05:39.239225+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:51.593261+00:00"
+      "checked_utc": "2026-12-07T19:05:39.419127+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-07T19:00:51.768391+00:00"
+      "checked_utc": "2026-12-07T19:05:39.812485+00:00"
     }
   },
   "source_warnings": [],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-06 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-06T19:00:51.958822+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-06T18:07:55+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[VOLCANO HVO] Kilauea | 2026-12-07 | YELLOW / ADVISORY | Source: USGS-HVO",
