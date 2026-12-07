@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-07T22:15:40.128099+00:00",
+  "generated_utc": "2026-12-07T22:20:44.931101+00:00",
   "status": "ok",
   "coverage_status": "normal",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:18.524537+00:00"
+      "checked_utc": "2026-12-07T22:20:23.775602+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:29.287524+00:00"
+      "checked_utc": "2026-12-07T22:20:34.816441+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:35.138847+00:00"
+      "checked_utc": "2026-12-07T22:20:39.568574+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:35.959842+00:00"
+      "checked_utc": "2026-12-07T22:20:40.191662+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:36.990154+00:00"
+      "checked_utc": "2026-12-07T22:20:41.202649+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:37.573868+00:00"
+      "checked_utc": "2026-12-07T22:20:42.382903+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:38.345690+00:00"
+      "checked_utc": "2026-12-07T22:20:43.215240+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:39.374558+00:00"
+      "checked_utc": "2026-12-07T22:20:44.308778+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:39.724866+00:00"
+      "checked_utc": "2026-12-07T22:20:44.756527+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-07T22:15:40.127180+00:00"
+      "checked_utc": "2026-12-07T22:20:44.930285+00:00"
     }
   },
   "source_warnings": [],
@@ -52,6 +52,13 @@
       "detected_utc": "2026-12-07T18:45:43.261885+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-07T17:27:14+00:00",
       "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Marapi | 2026-12-07T22:18:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-07T22:20:44.930484+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
