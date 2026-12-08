@@ -1,50 +1,52 @@
 {
-  "generated_utc": "2026-12-08T18:20:48.652262+00:00",
+  "generated_utc": "2026-12-08T18:25:36.515048+00:00",
   "status": "ok",
-  "coverage_status": "normal",
+  "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:26.529328+00:00"
+      "checked_utc": "2026-12-08T18:25:15.207205+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:37.394268+00:00"
+      "checked_utc": "2026-12-08T18:25:26.140565+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:43.823163+00:00"
+      "checked_utc": "2026-12-08T18:25:31.414704+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:44.559985+00:00"
+      "checked_utc": "2026-12-08T18:25:32.098017+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:45.575057+00:00"
+      "checked_utc": "2026-12-08T18:25:33.151225+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:46.394880+00:00"
+      "checked_utc": "2026-12-08T18:25:33.803739+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:47.161487+00:00"
+      "checked_utc": "2026-12-08T18:25:34.549959+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:48.217581+00:00"
+      "checked_utc": "2026-12-08T18:25:35.584800+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:48.434241+00:00"
+      "checked_utc": "2026-12-08T18:25:36.123104+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-08T18:20:48.651294+00:00"
+      "checked_utc": "2026-12-08T18:25:36.514218+00:00"
     }
   },
-  "source_warnings": [],
+  "source_warnings": [
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
+  ],
   "alerts": [
     {
       "type": "volcano",
