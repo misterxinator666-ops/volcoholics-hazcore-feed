@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-11T13:35:33.206877+00:00",
+  "generated_utc": "2026-12-11T13:40:39.310793+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:12.072802+00:00"
+      "checked_utc": "2026-12-11T13:40:19.297082+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:23.002640+00:00"
+      "checked_utc": "2026-12-11T13:40:29.724153+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:28.104328+00:00"
+      "checked_utc": "2026-12-11T13:40:34.725580+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:28.502261+00:00"
+      "checked_utc": "2026-12-11T13:40:35.265598+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:29.474543+00:00"
+      "checked_utc": "2026-12-11T13:40:36.255699+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:30.116986+00:00"
+      "checked_utc": "2026-12-11T13:40:36.853513+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:30.900554+00:00"
+      "checked_utc": "2026-12-11T13:40:37.661911+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:31.906420+00:00"
+      "checked_utc": "2026-12-11T13:40:38.699403+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:32.620565+00:00"
+      "checked_utc": "2026-12-11T13:40:38.877101+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-11T13:35:33.205653+00:00"
+      "checked_utc": "2026-12-11T13:40:39.309492+00:00"
     }
   },
   "source_warnings": [
@@ -74,6 +74,13 @@
       "message": "[EARTHQUAKE PRIORITY] M5.2 | 233 km WSW of Adak, Alaska | Depth: 1 km | UTC: 2026-12-11 13:20:00+00:00 | Source: USGS",
       "detected_utc": "2026-12-11T13:25:30.370519+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpvudc",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.1 | 238 km W of Adak, Alaska | Depth: 10 km | UTC: 2026-12-11 13:20:00.264000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-11T13:40:39.309985+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
       "source_link_type": "report"
     }
   ],
