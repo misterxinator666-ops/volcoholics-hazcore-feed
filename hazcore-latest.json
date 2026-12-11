@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-11T20:00:45.102004+00:00",
+  "generated_utc": "2026-12-11T20:05:31.793582+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:23.448813+00:00"
+      "checked_utc": "2026-12-11T20:05:11.179240+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:34.543134+00:00"
+      "checked_utc": "2026-12-11T20:05:21.870363+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:39.694321+00:00"
+      "checked_utc": "2026-12-11T20:05:26.979758+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:40.333737+00:00"
+      "checked_utc": "2026-12-11T20:05:27.586880+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:41.457991+00:00"
+      "checked_utc": "2026-12-11T20:05:28.507102+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:42.423409+00:00"
+      "checked_utc": "2026-12-11T20:05:29.120391+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:43.237475+00:00"
+      "checked_utc": "2026-12-11T20:05:29.923696+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:44.221129+00:00"
+      "checked_utc": "2026-12-11T20:05:31.154194+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:44.503200+00:00"
+      "checked_utc": "2026-12-11T20:05:31.215234+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-11T20:00:45.101004+00:00"
+      "checked_utc": "2026-12-11T20:05:31.792354+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-10 | ORANGE / WATCH | Source: USGS-HVO",
-      "detected_utc": "2026-12-10T20:05:30.451015+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-10T18:13:40+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M5.2 | 8 km NNW of Minto, Alaska | Depth: 5 km | UTC: 2026-12-11 05:00:45.330000+00:00 | Source: USGS",
