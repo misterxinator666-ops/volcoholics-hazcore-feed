@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-12T13:40:38.874226+00:00",
+  "generated_utc": "2026-12-12T13:45:33.368777+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:16.937396+00:00"
+      "checked_utc": "2026-12-12T13:45:10.296789+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:29.019613+00:00"
+      "checked_utc": "2026-12-12T13:45:22.530350+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:34.096268+00:00"
+      "checked_utc": "2026-12-12T13:45:27.945866+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:34.482771+00:00"
+      "checked_utc": "2026-12-12T13:45:28.618455+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:35.391861+00:00"
+      "checked_utc": "2026-12-12T13:45:29.626839+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:35.996372+00:00"
+      "checked_utc": "2026-12-12T13:45:30.167120+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:36.778219+00:00"
+      "checked_utc": "2026-12-12T13:45:31.005023+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:37.808555+00:00"
+      "checked_utc": "2026-12-12T13:45:31.988833+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:38.456725+00:00"
+      "checked_utc": "2026-12-12T13:45:32.620402+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:40:38.873039+00:00"
+      "checked_utc": "2026-12-12T13:45:33.367981+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE PRIORITY] M5.1 | 238 km W of Adak, Alaska | Depth: 10 km | UTC: 2026-12-11 13:20:00.264000+00:00 | Source: USGS",
-      "detected_utc": "2026-12-11T13:40:39.309985+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[VOLCANO HVO] Kilauea | 2026-12-11 | ORANGE / WATCH | Source: USGS-HVO",
