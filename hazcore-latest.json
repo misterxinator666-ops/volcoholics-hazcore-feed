@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-12T05:15:35.610524+00:00",
+  "generated_utc": "2026-12-12T05:20:36.002878+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:13.502809+00:00"
+      "checked_utc": "2026-12-12T05:20:13.712218+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:25.463186+00:00"
+      "checked_utc": "2026-12-12T05:20:25.322549+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:30.431767+00:00"
+      "checked_utc": "2026-12-12T05:20:30.266627+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:30.871720+00:00"
+      "checked_utc": "2026-12-12T05:20:30.643604+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:31.893589+00:00"
+      "checked_utc": "2026-12-12T05:20:31.627069+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:32.914871+00:00"
+      "checked_utc": "2026-12-12T05:20:32.201886+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:33.749376+00:00"
+      "checked_utc": "2026-12-12T05:20:32.955170+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:34.698272+00:00"
+      "checked_utc": "2026-12-12T05:20:34.522566+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:35.042852+00:00"
+      "checked_utc": "2026-12-12T05:20:35.165186+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-12T05:15:35.609352+00:00"
+      "checked_utc": "2026-12-12T05:20:36.002005+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE SIGNIFICANT] M5.2 | 8 km NNW of Minto, Alaska | Depth: 5 km | UTC: 2026-12-11 05:00:45.330000+00:00 | Source: USGS",
-      "detected_utc": "2026-12-11T05:20:31.362823+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE UPDATE] M5.2 | 8 km NNW of Minto, Alaska | Depth: 5 km | UTC: 2026-12-11 05:00:44.616000+00:00 | Source: USGS",
