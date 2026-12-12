@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-12T13:20:40.930215+00:00",
+  "generated_utc": "2026-12-12T13:25:33.340181+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:18.142506+00:00"
+      "checked_utc": "2026-12-12T13:25:10.115165+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:30.150109+00:00"
+      "checked_utc": "2026-12-12T13:25:22.256155+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:35.446831+00:00"
+      "checked_utc": "2026-12-12T13:25:27.393226+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:36.171193+00:00"
+      "checked_utc": "2026-12-12T13:25:27.754137+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:37.417981+00:00"
+      "checked_utc": "2026-12-12T13:25:28.712707+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:38.249241+00:00"
+      "checked_utc": "2026-12-12T13:25:29.295545+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:39.076164+00:00"
+      "checked_utc": "2026-12-12T13:25:29.985349+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:40.063993+00:00"
+      "checked_utc": "2026-12-12T13:25:32.724136+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:40.521817+00:00"
+      "checked_utc": "2026-12-12T13:25:32.778821+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-12T13:20:40.929354+00:00"
+      "checked_utc": "2026-12-12T13:25:33.339070+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE PRIORITY] M5.2 | 233 km WSW of Adak, Alaska | Depth: 1 km | UTC: 2026-12-11 13:20:00+00:00 | Source: USGS",
-      "detected_utc": "2026-12-11T13:25:30.370519+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpvudc",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE PRIORITY] M5.1 | 238 km W of Adak, Alaska | Depth: 10 km | UTC: 2026-12-11 13:20:00.264000+00:00 | Source: USGS",
