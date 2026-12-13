@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-13T11:15:37.025755+00:00",
+  "generated_utc": "2026-12-13T11:20:37.336894+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:12.770715+00:00"
+      "checked_utc": "2026-12-13T11:20:14.802049+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:24.260860+00:00"
+      "checked_utc": "2026-12-13T11:20:26.478334+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:29.735844+00:00"
+      "checked_utc": "2026-12-13T11:20:31.864430+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:30.582741+00:00"
+      "checked_utc": "2026-12-13T11:20:32.353227+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:31.760137+00:00"
+      "checked_utc": "2026-12-13T11:20:33.217365+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:32.883928+00:00"
+      "checked_utc": "2026-12-13T11:20:33.859611+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:33.820874+00:00"
+      "checked_utc": "2026-12-13T11:20:34.707905+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:35.964221+00:00"
+      "checked_utc": "2026-12-13T11:20:36.213932+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:36.313258+00:00"
+      "checked_utc": "2026-12-13T11:20:36.573860+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-13T11:15:37.024880+00:00"
+      "checked_utc": "2026-12-13T11:20:37.335842+00:00"
     }
   },
   "source_warnings": [
