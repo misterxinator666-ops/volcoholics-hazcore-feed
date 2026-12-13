@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-13T21:35:33.108521+00:00",
+  "generated_utc": "2026-12-13T21:40:37.378827+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:10.705642+00:00"
+      "checked_utc": "2026-12-13T21:40:14.681235+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:22.101502+00:00"
+      "checked_utc": "2026-12-13T21:40:26.240343+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:27.714979+00:00"
+      "checked_utc": "2026-12-13T21:40:31.714715+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:28.295398+00:00"
+      "checked_utc": "2026-12-13T21:40:32.355469+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:29.312323+00:00"
+      "checked_utc": "2026-12-13T21:40:33.387920+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:29.878968+00:00"
+      "checked_utc": "2026-12-13T21:40:33.969772+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:30.743227+00:00"
+      "checked_utc": "2026-12-13T21:40:34.815159+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:32.281167+00:00"
+      "checked_utc": "2026-12-13T21:40:36.226210+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:32.339623+00:00"
+      "checked_utc": "2026-12-13T21:40:36.772523+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-13T21:35:33.107496+00:00"
+      "checked_utc": "2026-12-13T21:40:37.378108+00:00"
     }
   },
   "source_warnings": [
@@ -53,6 +53,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-12-13 | ORANGE / WATCH | Source: USGS-HVO",
       "detected_utc": "2026-12-13T19:30:39.195047+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-13T18:24:05+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.4 | 72 km ENE of Dingxi, China | Depth: 10 km | UTC: 2026-12-13 21:13:21.268000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-13T21:40:37.378270+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
       "source_link_type": "report"
     }
   ],
