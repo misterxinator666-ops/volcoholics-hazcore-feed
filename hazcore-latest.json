@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-14T21:35:36.824752+00:00",
+  "generated_utc": "2026-12-14T21:40:42.387810+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:12.579551+00:00"
+      "checked_utc": "2026-12-14T21:40:15.405084+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:25.860438+00:00"
+      "checked_utc": "2026-12-14T21:40:30.489018+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:31.549692+00:00"
+      "checked_utc": "2026-12-14T21:40:36.580596+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:31.864094+00:00"
+      "checked_utc": "2026-12-14T21:40:37.191081+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:32.968312+00:00"
+      "checked_utc": "2026-12-14T21:40:38.250114+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:33.539031+00:00"
+      "checked_utc": "2026-12-14T21:40:39.263988+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:34.366030+00:00"
+      "checked_utc": "2026-12-14T21:40:40.101796+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:35.870725+00:00"
+      "checked_utc": "2026-12-14T21:40:41.630776+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:36.242473+00:00"
+      "checked_utc": "2026-12-14T21:40:41.908834+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-14T21:35:36.823780+00:00"
+      "checked_utc": "2026-12-14T21:40:42.386965+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE PRIORITY] M5.4 | 72 km ENE of Dingxi, China | Depth: 10 km | UTC: 2026-12-13 21:13:21.268000+00:00 | Source: USGS",
-      "detected_utc": "2026-12-13T21:40:37.378270+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-14T13:33:41 | 2026-12-14 13:33:41 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
