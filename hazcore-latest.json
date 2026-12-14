@@ -1,51 +1,51 @@
 {
-  "generated_utc": "2026-12-14T16:26:14.449059+00:00",
+  "generated_utc": "2026-12-14T16:31:24.765933+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:25:10.164417+00:00"
+      "checked_utc": "2026-12-14T16:30:20.991604+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:02.027491+00:00"
+      "checked_utc": "2026-12-14T16:30:53.033152+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:07.735961+00:00"
+      "checked_utc": "2026-12-14T16:31:19.175014+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:08.544845+00:00"
+      "checked_utc": "2026-12-14T16:31:19.641883+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:10.049341+00:00"
+      "checked_utc": "2026-12-14T16:31:21.138165+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:10.613613+00:00"
+      "checked_utc": "2026-12-14T16:31:21.720832+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:11.398715+00:00"
+      "checked_utc": "2026-12-14T16:31:22.452052+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:13.808443+00:00"
+      "checked_utc": "2026-12-14T16:31:23.812610+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:13.871727+00:00"
+      "checked_utc": "2026-12-14T16:31:23.972065+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-14T16:26:14.447894+00:00"
+      "checked_utc": "2026-12-14T16:31:24.765052+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: The read operation timed out"
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
     {
