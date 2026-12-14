@@ -1,51 +1,51 @@
 {
-  "generated_utc": "2026-12-14T14:40:43.035559+00:00",
+  "generated_utc": "2026-12-14T14:45:58.168693+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:15.053997+00:00"
+      "checked_utc": "2026-12-14T14:45:13.994786+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:29.992415+00:00"
+      "checked_utc": "2026-12-14T14:45:45.539965+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:36.008381+00:00"
+      "checked_utc": "2026-12-14T14:45:51.367814+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:37.009925+00:00"
+      "checked_utc": "2026-12-14T14:45:52.020662+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:38.205780+00:00"
+      "checked_utc": "2026-12-14T14:45:53.116714+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:38.919366+00:00"
+      "checked_utc": "2026-12-14T14:45:53.732690+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:39.728647+00:00"
+      "checked_utc": "2026-12-14T14:45:54.557008+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:41.627980+00:00"
+      "checked_utc": "2026-12-14T14:45:57.596230+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:42.344753+00:00"
+      "checked_utc": "2026-12-14T14:45:57.762531+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-14T14:40:43.032872+00:00"
+      "checked_utc": "2026-12-14T14:45:58.167328+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
+    "Warning: could not fetch YVO notices: The read operation timed out"
   ],
   "alerts": [
     {
