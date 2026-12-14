@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-14T13:35:56.402369+00:00",
+  "generated_utc": "2026-12-14T13:41:00.613103+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:12.156400+00:00"
+      "checked_utc": "2026-12-14T13:40:15.748736+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:43.250826+00:00"
+      "checked_utc": "2026-12-14T13:40:49.341064+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:48.862611+00:00"
+      "checked_utc": "2026-12-14T13:40:54.847910+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:49.324579+00:00"
+      "checked_utc": "2026-12-14T13:40:55.461250+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:51.360756+00:00"
+      "checked_utc": "2026-12-14T13:40:56.517418+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:51.964746+00:00"
+      "checked_utc": "2026-12-14T13:40:57.414635+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:52.754387+00:00"
+      "checked_utc": "2026-12-14T13:40:58.274820+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:55.636489+00:00"
+      "checked_utc": "2026-12-14T13:40:59.705992+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:56.006270+00:00"
+      "checked_utc": "2026-12-14T13:41:00.188646+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-14T13:35:56.397830+00:00"
+      "checked_utc": "2026-12-14T13:41:00.610778+00:00"
     }
   },
   "source_warnings": [
@@ -60,6 +60,13 @@
       "message": "[EARTHQUAKE PRIORITY] M5.4 | 72 km ENE of Dingxi, China | Depth: 10 km | UTC: 2026-12-13 21:13:21.268000+00:00 | Source: USGS",
       "detected_utc": "2026-12-13T21:40:37.378270+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+      "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-14T13:33:41 | 2026-12-14 13:33:41 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
+      "detected_utc": "2026-12-14T13:41:00.612043+00:00",
+      "source_url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261214133058.pdf",
       "source_link_type": "report"
     }
   ],
