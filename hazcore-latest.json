@@ -1,67 +1,53 @@
 {
-  "generated_utc": "2026-12-15T21:40:47.566698+00:00",
+  "generated_utc": "2026-12-15T21:45:41.278393+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:17.086563+00:00"
+      "checked_utc": "2026-12-15T21:45:13.221238+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:32.036482+00:00"
+      "checked_utc": "2026-12-15T21:45:27.805930+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:40.339760+00:00"
+      "checked_utc": "2026-12-15T21:45:36.373198+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:41.004430+00:00"
+      "checked_utc": "2026-12-15T21:45:36.821831+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:42.009968+00:00"
+      "checked_utc": "2026-12-15T21:45:37.681390+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:43.059517+00:00"
+      "checked_utc": "2026-12-15T21:45:38.266357+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:45.379939+00:00"
+      "checked_utc": "2026-12-15T21:45:39.129081+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:46.737770+00:00"
+      "checked_utc": "2026-12-15T21:45:40.505931+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:47.155569+00:00"
+      "checked_utc": "2026-12-15T21:45:40.680861+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-15T21:40:47.564974+00:00"
+      "checked_utc": "2026-12-15T21:45:41.277276+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO STATUS] USGS / Kilauea | ORANGE / WATCH -> YELLOW / ADVISORY | Region: Hawaii | Issued: 2026-12-14 | Source: USGS",
-      "detected_utc": "2026-12-14T21:45:40.931176+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-14T14:33:46+00:00",
-      "source_link_type": "report"
-    },
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-14 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-14T21:45:40.931176+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-14T14:33:46+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[INGV-OE RETURN_TO_NORMAL] Stromboli | 2026-12-15T08:11:11 | 2026-12-15 08:11:11 IL RIENTRO DEI PARAMETRI ALLA NORMALE ATTIVITà STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
