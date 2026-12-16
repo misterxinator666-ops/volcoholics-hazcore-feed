@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-16T19:50:45.002510+00:00",
+  "generated_utc": "2026-12-16T19:55:37.783704+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:13.331059+00:00"
+      "checked_utc": "2026-12-16T19:55:09.398245+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:29.303779+00:00"
+      "checked_utc": "2026-12-16T19:55:23.134582+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:39.451734+00:00"
+      "checked_utc": "2026-12-16T19:55:32.093523+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:39.773005+00:00"
+      "checked_utc": "2026-12-16T19:55:32.654357+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:40.811602+00:00"
+      "checked_utc": "2026-12-16T19:55:33.625002+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:41.409091+00:00"
+      "checked_utc": "2026-12-16T19:55:34.219193+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:42.224276+00:00"
+      "checked_utc": "2026-12-16T19:55:34.956293+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:44.111669+00:00"
+      "checked_utc": "2026-12-16T19:55:36.371791+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:44.353678+00:00"
+      "checked_utc": "2026-12-16T19:55:36.747002+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-16T19:50:45.001551+00:00"
+      "checked_utc": "2026-12-16T19:55:37.782690+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-15 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-15T19:50:46.339196+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-15T18:46:37+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Raung | 2026-12-16T00:00:00+00:00 | activity_increase | Source: PVMBG",
