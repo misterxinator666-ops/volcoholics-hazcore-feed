@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-16T21:25:37.766419+00:00",
+  "generated_utc": "2026-12-16T21:30:43.054785+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:10.376730+00:00"
+      "checked_utc": "2026-12-16T21:30:17.252351+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:23.844985+00:00"
+      "checked_utc": "2026-12-16T21:30:30.023412+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:32.196488+00:00"
+      "checked_utc": "2026-12-16T21:30:38.261987+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:32.749816+00:00"
+      "checked_utc": "2026-12-16T21:30:38.587051+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:33.696565+00:00"
+      "checked_utc": "2026-12-16T21:30:39.636819+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:34.684967+00:00"
+      "checked_utc": "2026-12-16T21:30:40.180086+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:35.458309+00:00"
+      "checked_utc": "2026-12-16T21:30:40.992613+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:36.805956+00:00"
+      "checked_utc": "2026-12-16T21:30:42.443125+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:37.354400+00:00"
+      "checked_utc": "2026-12-16T21:30:42.626214+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:25:37.765381+00:00"
+      "checked_utc": "2026-12-16T21:30:43.053525+00:00"
     }
   },
   "source_warnings": [
@@ -116,6 +116,13 @@
       "message": "[EARTHQUAKE PRIORITY] M5.7 | Rat Islands, Aleutian Islands, Alaska | Depth: 171.3 km | UTC: 2026-12-16 21:13:02.336000+00:00 | Source: USGS",
       "detected_utc": "2026-12-16T21:25:37.765622+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywgcde",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.7 | Rat Islands, Aleutian Islands, Alaska | Depth: 158.592 km | UTC: 2026-12-16 21:13:03.171000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-16T21:30:43.053793+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
       "source_link_type": "report"
     }
   ],
