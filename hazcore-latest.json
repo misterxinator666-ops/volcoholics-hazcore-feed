@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-16T00:05:42.189074+00:00",
+  "generated_utc": "2026-12-16T00:10:45.018639+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:13.179822+00:00"
+      "checked_utc": "2026-12-16T00:10:15.113374+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:27.504469+00:00"
+      "checked_utc": "2026-12-16T00:10:30.041945+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:36.554914+00:00"
+      "checked_utc": "2026-12-16T00:10:39.044897+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:36.912258+00:00"
+      "checked_utc": "2026-12-16T00:10:39.619543+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:37.923749+00:00"
+      "checked_utc": "2026-12-16T00:10:40.629471+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:38.586084+00:00"
+      "checked_utc": "2026-12-16T00:10:41.219497+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:39.444321+00:00"
+      "checked_utc": "2026-12-16T00:10:41.932846+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:40.802406+00:00"
+      "checked_utc": "2026-12-16T00:10:43.526675+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:41.573067+00:00"
+      "checked_utc": "2026-12-16T00:10:44.538924+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:05:42.182554+00:00"
+      "checked_utc": "2026-12-16T00:10:45.017030+00:00"
     }
   },
   "source_warnings": [
@@ -61,6 +61,13 @@
       "detected_utc": "2026-12-15T19:50:46.339196+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-15T18:46:37+00:00",
       "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Raung | 2026-12-16T00:00:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-16T00:10:45.018002+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
