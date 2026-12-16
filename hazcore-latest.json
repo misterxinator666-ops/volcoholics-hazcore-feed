@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-16T01:20:44.215233+00:00",
+  "generated_utc": "2026-12-16T01:25:39.297856+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:13.929234+00:00"
+      "checked_utc": "2026-12-16T01:25:10.597502+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:29.569986+00:00"
+      "checked_utc": "2026-12-16T01:25:25.237645+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:38.180241+00:00"
+      "checked_utc": "2026-12-16T01:25:33.910496+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:38.495791+00:00"
+      "checked_utc": "2026-12-16T01:25:34.593738+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:39.557952+00:00"
+      "checked_utc": "2026-12-16T01:25:35.733744+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:40.370791+00:00"
+      "checked_utc": "2026-12-16T01:25:36.315950+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:41.171670+00:00"
+      "checked_utc": "2026-12-16T01:25:37.057017+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:42.733240+00:00"
+      "checked_utc": "2026-12-16T01:25:38.434604+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:43.651288+00:00"
+      "checked_utc": "2026-12-16T01:25:38.886172+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-16T01:20:44.213563+00:00"
+      "checked_utc": "2026-12-16T01:25:39.296313+00:00"
     }
   },
   "source_warnings": [
@@ -94,6 +94,13 @@
       "type": "volcano",
       "message": "[PVMBG YELLOW] Karangetang | 2026-12-15T15:40:00+00:00 | activity_increase | Source: PVMBG",
       "detected_utc": "2026-12-16T01:20:44.214236+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Sorikmarapi | 2026-12-16T01:16:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-16T01:25:39.296875+00:00",
       "source_url": "https://magma.esdm.go.id/v1/vona/",
       "source_link_type": "source"
     }
