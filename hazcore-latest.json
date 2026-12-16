@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-16T00:25:48.274880+00:00",
+  "generated_utc": "2026-12-16T00:30:52.736363+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:11.582270+00:00"
+      "checked_utc": "2026-12-16T00:30:19.160515+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:27.125694+00:00"
+      "checked_utc": "2026-12-16T00:30:34.953694+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:42.863275+00:00"
+      "checked_utc": "2026-12-16T00:30:47.635226+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:43.462464+00:00"
+      "checked_utc": "2026-12-16T00:30:48.027376+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:44.501670+00:00"
+      "checked_utc": "2026-12-16T00:30:48.962146+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:45.165487+00:00"
+      "checked_utc": "2026-12-16T00:30:49.507688+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:45.972520+00:00"
+      "checked_utc": "2026-12-16T00:30:50.276425+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:47.369613+00:00"
+      "checked_utc": "2026-12-16T00:30:51.793136+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:47.828525+00:00"
+      "checked_utc": "2026-12-16T00:30:52.255553+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-16T00:25:48.273679+00:00"
+      "checked_utc": "2026-12-16T00:30:52.734632+00:00"
     }
   },
   "source_warnings": [
@@ -66,6 +66,13 @@
       "type": "volcano",
       "message": "[PVMBG YELLOW] Raung | 2026-12-16T00:00:00+00:00 | activity_increase | Source: PVMBG",
       "detected_utc": "2026-12-16T00:10:45.018002+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Marapi | 2026-12-16T00:19:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-16T00:30:52.735474+00:00",
       "source_url": "https://magma.esdm.go.id/v1/vona/",
       "source_link_type": "source"
     }
