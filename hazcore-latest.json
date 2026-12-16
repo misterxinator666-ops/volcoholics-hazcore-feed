@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-16T21:20:39.735532+00:00",
+  "generated_utc": "2026-12-16T21:25:37.766419+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:14.138357+00:00"
+      "checked_utc": "2026-12-16T21:25:10.376730+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:27.368243+00:00"
+      "checked_utc": "2026-12-16T21:25:23.844985+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:35.360313+00:00"
+      "checked_utc": "2026-12-16T21:25:32.196488+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:35.682683+00:00"
+      "checked_utc": "2026-12-16T21:25:32.749816+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:36.288443+00:00"
+      "checked_utc": "2026-12-16T21:25:33.696565+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:36.846136+00:00"
+      "checked_utc": "2026-12-16T21:25:34.684967+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:37.586349+00:00"
+      "checked_utc": "2026-12-16T21:25:35.458309+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:38.945565+00:00"
+      "checked_utc": "2026-12-16T21:25:36.805956+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:39.317970+00:00"
+      "checked_utc": "2026-12-16T21:25:37.354400+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-16T21:20:39.734167+00:00"
+      "checked_utc": "2026-12-16T21:25:37.765381+00:00"
     }
   },
   "source_warnings": [
@@ -109,6 +109,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-12-16 | YELLOW / ADVISORY | Source: USGS-HVO",
       "detected_utc": "2026-12-16T20:15:39.314427+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-16T19:39:12+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.7 | Rat Islands, Aleutian Islands, Alaska | Depth: 171.3 km | UTC: 2026-12-16 21:13:02.336000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-16T21:25:37.765622+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywgcde",
       "source_link_type": "report"
     }
   ],
