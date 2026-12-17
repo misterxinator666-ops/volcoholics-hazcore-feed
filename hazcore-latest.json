@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-17T08:40:36.358364+00:00",
+  "generated_utc": "2026-12-17T08:45:39.277239+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:10.971082+00:00"
+      "checked_utc": "2026-12-17T08:45:12.319188+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:23.478201+00:00"
+      "checked_utc": "2026-12-17T08:45:24.886967+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:30.992478+00:00"
+      "checked_utc": "2026-12-17T08:45:32.579670+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:31.554291+00:00"
+      "checked_utc": "2026-12-17T08:45:33.280978+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:32.619835+00:00"
+      "checked_utc": "2026-12-17T08:45:34.257584+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:33.198940+00:00"
+      "checked_utc": "2026-12-17T08:45:34.847221+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:34.078997+00:00"
+      "checked_utc": "2026-12-17T08:45:35.656295+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:35.419951+00:00"
+      "checked_utc": "2026-12-17T08:45:38.547884+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:35.787602+00:00"
+      "checked_utc": "2026-12-17T08:45:38.897538+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-17T08:40:36.357110+00:00"
+      "checked_utc": "2026-12-17T08:45:39.275927+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-16T08:33:32 | 2026-12-16 08:33:32 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
-      "detected_utc": "2026-12-16T08:40:40.253447+00:00",
-      "source_url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261216082642.pdf",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[INGV-OE RETURN_TO_NORMAL] Stromboli | 2026-12-16T15:24:42 | 2026-12-16 15:24:42 IL RIENTRO DEI PARAMETRI ALLA NORMALE ATTIVITà STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
