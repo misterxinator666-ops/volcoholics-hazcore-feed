@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-17T00:35:39.568676+00:00",
+  "generated_utc": "2026-12-17T00:40:41.664796+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:13.017974+00:00"
+      "checked_utc": "2026-12-17T00:40:15.378233+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:25.671245+00:00"
+      "checked_utc": "2026-12-17T00:40:27.865044+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:33.805998+00:00"
+      "checked_utc": "2026-12-17T00:40:35.840905+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:34.370707+00:00"
+      "checked_utc": "2026-12-17T00:40:36.665826+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:35.370956+00:00"
+      "checked_utc": "2026-12-17T00:40:37.786361+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:35.971525+00:00"
+      "checked_utc": "2026-12-17T00:40:38.426836+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:36.713109+00:00"
+      "checked_utc": "2026-12-17T00:40:39.197955+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:38.128174+00:00"
+      "checked_utc": "2026-12-17T00:40:40.635328+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:38.638446+00:00"
+      "checked_utc": "2026-12-17T00:40:40.905668+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-17T00:35:39.567080+00:00"
+      "checked_utc": "2026-12-17T00:40:41.663284+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[PVMBG YELLOW] Gamkonora | 2026-12-15T22:32:00+00:00 | activity_increase | Source: PVMBG",
-      "detected_utc": "2026-12-16T00:35:41.951847+00:00",
-      "source_url": "https://magma.esdm.go.id/v1/vona/",
-      "source_link_type": "source"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Dempo | 2026-12-16T01:02:00+00:00 | activity_increase | Source: PVMBG",
