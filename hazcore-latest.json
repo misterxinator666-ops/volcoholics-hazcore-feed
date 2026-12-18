@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-18T13:20:46.959630+00:00",
+  "generated_utc": "2026-12-18T13:25:39.087898+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:17.405210+00:00"
+      "checked_utc": "2026-12-18T13:25:11.725329+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:30.651782+00:00"
+      "checked_utc": "2026-12-18T13:25:25.698634+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:39.133452+00:00"
+      "checked_utc": "2026-12-18T13:25:33.765110+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:40.006890+00:00"
+      "checked_utc": "2026-12-18T13:25:34.149599+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:41.006476+00:00"
+      "checked_utc": "2026-12-18T13:25:35.246161+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:41.668107+00:00"
+      "checked_utc": "2026-12-18T13:25:35.970374+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:42.550702+00:00"
+      "checked_utc": "2026-12-18T13:25:36.735395+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:45.661432+00:00"
+      "checked_utc": "2026-12-18T13:25:38.302254+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:45.849698+00:00"
+      "checked_utc": "2026-12-18T13:25:38.665732+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:20:46.958744+00:00"
+      "checked_utc": "2026-12-18T13:25:39.086893+00:00"
     }
   },
   "source_warnings": [
@@ -66,6 +66,13 @@
       "type": "earthquake",
       "message": "[EARTHQUAKE PRIORITY] M7.1 | 75 km ENE of Shikotan, Russia | Depth: 79.744 km | UTC: 2026-12-18 12:54:45.853000+00:00 | Source: USGS",
       "detected_utc": "2026-12-18T13:15:45.537465+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE UPDATE] M7.1 | 75 km ENE of Shikotan, Russia | Depth: 79.744 km | UTC: 2026-12-18 12:54:45.853000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-18T13:25:39.087134+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "source_link_type": "report"
     }
