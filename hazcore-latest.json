@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-18T13:05:43.914685+00:00",
+  "generated_utc": "2026-12-18T13:10:44.226079+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:16.566727+00:00"
+      "checked_utc": "2026-12-18T13:10:14.800922+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:29.156591+00:00"
+      "checked_utc": "2026-12-18T13:10:28.511189+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:37.459683+00:00"
+      "checked_utc": "2026-12-18T13:10:37.214734+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:38.122078+00:00"
+      "checked_utc": "2026-12-18T13:10:38.154512+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:39.030956+00:00"
+      "checked_utc": "2026-12-18T13:10:39.382798+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:39.668029+00:00"
+      "checked_utc": "2026-12-18T13:10:40.346073+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:40.515789+00:00"
+      "checked_utc": "2026-12-18T13:10:41.198707+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:42.411748+00:00"
+      "checked_utc": "2026-12-18T13:10:43.448358+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:43.133210+00:00"
+      "checked_utc": "2026-12-18T13:10:43.631780+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:05:43.913681+00:00"
+      "checked_utc": "2026-12-18T13:10:44.224886+00:00"
     }
   },
   "source_warnings": [
@@ -53,6 +53,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-12-17 | YELLOW / ADVISORY | Source: USGS-HVO",
       "detected_utc": "2026-12-17T18:50:52.165394+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-17T18:32:21+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M7.2 | 78 km E of Shikotan, Russia | Depth: 65 km | UTC: 2026-12-18 12:54:45+00:00 | Source: USGS",
+      "detected_utc": "2026-12-18T13:10:44.225343+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9",
       "source_link_type": "report"
     }
   ],
