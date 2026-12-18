@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-18T13:10:44.226079+00:00",
+  "generated_utc": "2026-12-18T13:15:45.538228+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:14.800922+00:00"
+      "checked_utc": "2026-12-18T13:15:16.435575+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:28.511189+00:00"
+      "checked_utc": "2026-12-18T13:15:30.136998+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:37.214734+00:00"
+      "checked_utc": "2026-12-18T13:15:38.588293+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:38.154512+00:00"
+      "checked_utc": "2026-12-18T13:15:39.330701+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:39.382798+00:00"
+      "checked_utc": "2026-12-18T13:15:40.321861+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:40.346073+00:00"
+      "checked_utc": "2026-12-18T13:15:41.433577+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:41.198707+00:00"
+      "checked_utc": "2026-12-18T13:15:42.360715+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:43.448358+00:00"
+      "checked_utc": "2026-12-18T13:15:44.112304+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:43.631780+00:00"
+      "checked_utc": "2026-12-18T13:15:44.590169+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-18T13:10:44.224886+00:00"
+      "checked_utc": "2026-12-18T13:15:45.536889+00:00"
     }
   },
   "source_warnings": [
@@ -60,6 +60,13 @@
       "message": "[EARTHQUAKE PRIORITY] M7.2 | 78 km E of Shikotan, Russia | Depth: 65 km | UTC: 2026-12-18 12:54:45+00:00 | Source: USGS",
       "detected_utc": "2026-12-18T13:10:44.225343+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M7.1 | 75 km ENE of Shikotan, Russia | Depth: 79.744 km | UTC: 2026-12-18 12:54:45.853000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-18T13:15:45.537465+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "source_link_type": "report"
     }
   ],
