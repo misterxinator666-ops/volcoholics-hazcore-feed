@@ -1,52 +1,55 @@
 {
-  "generated_utc": "2026-12-19T07:25:55.492103+00:00",
+  "generated_utc": "2026-12-19T07:31:57.796345+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:08.216612+00:00"
+      "checked_utc": "2026-12-19T07:30:13.632825+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:21.968748+00:00"
+      "checked_utc": "2026-12-19T07:31:24.537287+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:50.043566+00:00"
+      "checked_utc": "2026-12-19T07:31:52.508715+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:50.470475+00:00"
+      "checked_utc": "2026-12-19T07:31:53.090630+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:51.545701+00:00"
+      "checked_utc": "2026-12-19T07:31:54.057526+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:52.593307+00:00"
+      "checked_utc": "2026-12-19T07:31:55.023325+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:53.428954+00:00"
+      "checked_utc": "2026-12-19T07:31:55.832496+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:54.814509+00:00"
+      "checked_utc": "2026-12-19T07:31:57.186933+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:55.088958+00:00"
+      "checked_utc": "2026-12-19T07:31:57.388456+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-19T07:25:55.475338+00:00"
+      "checked_utc": "2026-12-19T07:31:57.787244+00:00"
     }
   },
   "source_warnings": [
+    "Warning: could not fetch CVO notices: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-17T18:32:21+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T08:25:41+00:00: HTTP Error 522: <none>",
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T08:55:24+00:00: HTTP Error 522: <none>"
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T21:53:32+00:00: HTTP Error 522: <none>"
   ],
   "alerts": [
     {
@@ -75,6 +78,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-12-18 | YELLOW / ADVISORY | Source: USGS-HVO",
       "detected_utc": "2026-12-18T19:35:43.563134+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-18T18:27:33+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-19T07:27:59 | 2026-12-19 07:27:59 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
+      "detected_utc": "2026-12-19T07:31:57.787435+00:00",
+      "source_url": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261219072055.pdf",
       "source_link_type": "report"
     }
   ],
