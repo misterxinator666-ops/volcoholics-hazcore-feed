@@ -1,53 +1,51 @@
 {
-  "generated_utc": "2026-12-21T21:01:31.730471+00:00",
+  "generated_utc": "2026-12-21T21:05:40.610920+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:00:29.365402+00:00"
+      "checked_utc": "2026-12-21T21:05:16.194395+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:00.077090+00:00"
+      "checked_utc": "2026-12-21T21:05:27.771934+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:26.216756+00:00"
+      "checked_utc": "2026-12-21T21:05:34.478836+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:26.947685+00:00"
+      "checked_utc": "2026-12-21T21:05:35.321368+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:28.085212+00:00"
+      "checked_utc": "2026-12-21T21:05:36.352977+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:28.823086+00:00"
+      "checked_utc": "2026-12-21T21:05:37.076931+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:29.703658+00:00"
+      "checked_utc": "2026-12-21T21:05:38.038899+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:31.043206+00:00"
+      "checked_utc": "2026-12-21T21:05:39.413303+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:31.138294+00:00"
+      "checked_utc": "2026-12-21T21:05:40.161897+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-21T21:01:31.728906+00:00"
+      "checked_utc": "2026-12-21T21:05:40.608958+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T21:53:32+00:00: HTTP Error 522: <none>",
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T21:53:32+00:00: HTTP Error 522: <none>"
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
     {
@@ -83,6 +81,13 @@
       "message": "[EARTHQUAKE PRIORITY] M5.2 | 52 km W of Atka, Alaska | Depth: 115.1 km | UTC: 2026-12-21 20:47:05.445000+00:00 | Source: USGS",
       "detected_utc": "2026-12-21T20:56:07.850561+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE PRIORITY] M5.5 | 54 km W of Atka, Alaska | Depth: 118.503 km | UTC: 2026-12-21 20:47:04.311000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-21T21:05:40.610043+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
       "source_link_type": "report"
     }
   ],
