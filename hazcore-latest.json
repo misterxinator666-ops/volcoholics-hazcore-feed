@@ -1,54 +1,53 @@
 {
-  "generated_utc": "2026-12-21T23:31:37.064110+00:00",
+  "generated_utc": "2026-12-21T23:36:14.468418+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:30:21.919724+00:00"
+      "checked_utc": "2026-12-21T23:35:13.297857+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:11.074959+00:00"
+      "checked_utc": "2026-12-21T23:35:43.407345+00:00"
     },
     "USGS-HVO": {
-      "status": "unavailable",
-      "error": "HTTPError",
-      "checked_utc": "2026-12-21T23:31:31.153915+00:00"
+      "status": "completed",
+      "checked_utc": "2026-12-21T23:36:08.773182+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:31.873198+00:00"
+      "checked_utc": "2026-12-21T23:36:09.451047+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:33.023488+00:00"
+      "checked_utc": "2026-12-21T23:36:10.503425+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:33.605443+00:00"
+      "checked_utc": "2026-12-21T23:36:11.537834+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:34.408225+00:00"
+      "checked_utc": "2026-12-21T23:36:12.418780+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:35.787745+00:00"
+      "checked_utc": "2026-12-21T23:36:13.811950+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:36.145314+00:00"
+      "checked_utc": "2026-12-21T23:36:13.886718+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-21T23:31:37.063056+00:00"
+      "checked_utc": "2026-12-21T23:36:14.467295+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-18T18:27:33+00:00: HTTP Error 522: <none>",
-    "Warning: could not fetch YVO notices: HTTP Error 522: <none>",
-    "Warning: USGS-HVO unavailable: HTTP Error 522: <none>"
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-20T16:54:06+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T21:53:32+00:00: HTTP Error 522: <none>"
   ],
   "alerts": [
     {
@@ -99,6 +98,13 @@
       "detected_utc": "2026-12-21T21:16:37.078327+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
       "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Anak Krakatau | 2026-12-21T23:15:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-21T23:36:14.467557+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
