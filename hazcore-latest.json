@@ -1,63 +1,56 @@
 {
-  "generated_utc": "2026-12-21T18:21:14.126896+00:00",
+  "generated_utc": "2026-12-21T18:26:36.125573+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:20:16.344444+00:00"
+      "checked_utc": "2026-12-21T18:25:11.742835+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:20:48.694493+00:00"
+      "checked_utc": "2026-12-21T18:25:25.029232+00:00"
     },
     "USGS-HVO": {
-      "status": "unavailable",
-      "error": "HTTPError",
-      "checked_utc": "2026-12-21T18:21:08.679946+00:00"
+      "status": "completed",
+      "checked_utc": "2026-12-21T18:26:30.535690+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:09.392429+00:00"
+      "checked_utc": "2026-12-21T18:26:30.886598+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:10.443848+00:00"
+      "checked_utc": "2026-12-21T18:26:31.992880+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:11.443526+00:00"
+      "checked_utc": "2026-12-21T18:26:33.417001+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:12.289987+00:00"
+      "checked_utc": "2026-12-21T18:26:34.207744+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:13.665338+00:00"
+      "checked_utc": "2026-12-21T18:26:35.564867+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:13.728571+00:00"
+      "checked_utc": "2026-12-21T18:26:35.738875+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-21T18:21:14.124946+00:00"
+      "checked_utc": "2026-12-21T18:26:36.124623+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch notice DOI-USGS-NMI-2026-12-17T23:56:05+00:00: HTTP Error 522: <none>",
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
-    "Warning: USGS-HVO unavailable: HTTP Error 522: <none>"
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T14:33:46+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-14T08:25:41+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-13T18:24:05+00:00: HTTP Error 522: <none>"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-20 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-20T18:26:35.945595+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-20T16:54:06+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "volcano",
       "message": "[PVMBG YELLOW] Dukono | 2026-12-19T23:07:00+00:00 | activity_increase | Source: PVMBG",
