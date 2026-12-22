@@ -1,53 +1,54 @@
 {
-  "generated_utc": "2026-12-22T01:31:19.857381+00:00",
+  "generated_utc": "2026-12-22T01:36:30.193282+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:30:18.267853+00:00"
+      "checked_utc": "2026-12-22T01:35:14.478148+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:30:29.212984+00:00"
+      "checked_utc": "2026-12-22T01:36:04.215211+00:00"
     },
     "USGS-HVO": {
-      "status": "completed",
-      "checked_utc": "2026-12-22T01:31:14.539766+00:00"
+      "status": "unavailable",
+      "error": "HTTPError",
+      "checked_utc": "2026-12-22T01:36:24.209834+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:15.165366+00:00"
+      "checked_utc": "2026-12-22T01:36:24.855351+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:16.196098+00:00"
+      "checked_utc": "2026-12-22T01:36:25.914423+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:16.767150+00:00"
+      "checked_utc": "2026-12-22T01:36:26.546682+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:17.628325+00:00"
+      "checked_utc": "2026-12-22T01:36:27.379808+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:19.215879+00:00"
+      "checked_utc": "2026-12-22T01:36:29.009600+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:19.469315+00:00"
+      "checked_utc": "2026-12-22T01:36:29.074709+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-22T01:31:19.856058+00:00"
+      "checked_utc": "2026-12-22T01:36:30.191957+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-15T22:52:12+00:00: HTTP Error 522: <none>",
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-15T18:46:37+00:00: HTTP Error 522: <none>"
+    "Warning: could not fetch notice DOI-USGS-CVO-2026-12-18T16:44:49+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch YVO notices: HTTP Error 522: <none>",
+    "Warning: USGS-HVO unavailable: HTTP Error 522: <none>"
   ],
   "alerts": [
     {
