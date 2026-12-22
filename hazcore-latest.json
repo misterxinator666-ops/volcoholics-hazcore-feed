@@ -1,61 +1,56 @@
 {
-  "generated_utc": "2026-12-22T03:10:53.152235+00:00",
+  "generated_utc": "2026-12-22T03:16:32.714340+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:11.380306+00:00"
+      "checked_utc": "2026-12-22T03:15:12.165563+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:41.028624+00:00"
+      "checked_utc": "2026-12-22T03:15:42.509381+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:47.384572+00:00"
+      "checked_utc": "2026-12-22T03:16:27.345934+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:48.071580+00:00"
+      "checked_utc": "2026-12-22T03:16:27.841398+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:49.134462+00:00"
+      "checked_utc": "2026-12-22T03:16:28.838788+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:49.665701+00:00"
+      "checked_utc": "2026-12-22T03:16:29.458677+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:50.535888+00:00"
+      "checked_utc": "2026-12-22T03:16:30.314522+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:51.870942+00:00"
+      "checked_utc": "2026-12-22T03:16:31.619431+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:52.041320+00:00"
+      "checked_utc": "2026-12-22T03:16:31.975491+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-22T03:10:53.150530+00:00"
+      "checked_utc": "2026-12-22T03:16:32.713324+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch notice DOI-USGS-CVO-2026-12-18T16:44:49+00:00: HTTP Error 522: <none>",
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-16T19:39:12+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-17T18:32:21+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-15T22:52:12+00:00: HTTP Error 522: <none>"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[PVMBG YELLOW] Dukono | 2026-12-19T23:07:00+00:00 | activity_increase | Source: PVMBG",
-      "detected_utc": "2026-12-21T03:16:14.044941+00:00",
-      "source_url": "https://magma.esdm.go.id/v1/vona/",
-      "source_link_type": "source"
-    },
     {
       "type": "volcano",
       "message": "[INGV-OE INITIAL_ASSESSMENT] Stromboli | 2026-12-21T08:57:08 | 2026-12-21 08:57:08 PRIMO COMUNICATO (VALUTAZIONE MULTIDISCIPLINARE) STROMBOLI DOWNLOAD PDF | Source: INGV-OE",
