@@ -1,51 +1,53 @@
 {
-  "generated_utc": "2026-12-23T18:55:35.911433+00:00",
+  "generated_utc": "2026-12-23T19:01:04.968509+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:12.194836+00:00"
+      "checked_utc": "2026-12-23T19:00:23.162046+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:22.213984+00:00"
+      "checked_utc": "2026-12-23T19:00:33.953034+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:27.469031+00:00"
+      "checked_utc": "2026-12-23T19:00:40.262120+00:00"
     },
     "IMO": {
-      "status": "completed",
-      "checked_utc": "2026-12-23T18:55:31.283927+00:00"
+      "status": "unavailable",
+      "error": "URLError",
+      "checked_utc": "2026-12-23T19:01:00.287490+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:32.302408+00:00"
+      "checked_utc": "2026-12-23T19:01:01.375445+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:32.885431+00:00"
+      "checked_utc": "2026-12-23T19:01:02.205525+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:33.717111+00:00"
+      "checked_utc": "2026-12-23T19:01:03.212715+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:34.686176+00:00"
+      "checked_utc": "2026-12-23T19:01:04.423765+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:35.144947+00:00"
+      "checked_utc": "2026-12-23T19:01:04.535019+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-23T18:55:35.910630+00:00"
+      "checked_utc": "2026-12-23T19:01:04.966175+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
+    "Warning: IMO unavailable: <urlopen error timed out>"
   ],
   "alerts": [
     {
