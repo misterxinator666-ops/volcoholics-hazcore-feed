@@ -1,50 +1,51 @@
 {
-  "generated_utc": "2026-12-25T15:10:38.855300+00:00",
+  "generated_utc": "2026-12-25T15:15:59.756335+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:18.008959+00:00"
+      "checked_utc": "2026-12-25T15:15:19.226897+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:28.055602+00:00"
+      "checked_utc": "2026-12-25T15:15:48.682758+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:33.120791+00:00"
+      "checked_utc": "2026-12-25T15:15:53.523708+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:34.268515+00:00"
+      "checked_utc": "2026-12-25T15:15:54.761736+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:35.303837+00:00"
+      "checked_utc": "2026-12-25T15:15:55.890006+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:36.181471+00:00"
+      "checked_utc": "2026-12-25T15:15:56.761771+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:37.088954+00:00"
+      "checked_utc": "2026-12-25T15:15:57.720555+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:38.115340+00:00"
+      "checked_utc": "2026-12-25T15:15:58.742280+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:38.434249+00:00"
+      "checked_utc": "2026-12-25T15:15:59.122162+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-25T15:10:38.849477+00:00"
+      "checked_utc": "2026-12-25T15:15:59.748751+00:00"
     }
   },
   "source_warnings": [
+    "Warning: could not fetch notice DOI-USGS-NMI-2026-12-17T23:56:05+00:00: HTTP Error 522: <none>",
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
