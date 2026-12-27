@@ -1,51 +1,51 @@
 {
-  "generated_utc": "2026-12-27T21:55:51.553887+00:00",
+  "generated_utc": "2026-12-27T22:01:08.040774+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:14.388669+00:00"
+      "checked_utc": "2026-12-27T22:00:27.135393+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:42.175743+00:00"
+      "checked_utc": "2026-12-27T22:00:56.169797+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:46.588226+00:00"
+      "checked_utc": "2026-12-27T22:01:01.251562+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:46.980348+00:00"
+      "checked_utc": "2026-12-27T22:01:03.492507+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:48.177855+00:00"
+      "checked_utc": "2026-12-27T22:01:04.672896+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:48.814196+00:00"
+      "checked_utc": "2026-12-27T22:01:05.343638+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:49.680554+00:00"
+      "checked_utc": "2026-12-27T22:01:06.232342+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:50.726222+00:00"
+      "checked_utc": "2026-12-27T22:01:07.277923+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:50.936286+00:00"
+      "checked_utc": "2026-12-27T22:01:07.596031+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-27T21:55:51.530442+00:00"
+      "checked_utc": "2026-12-27T22:01:08.016750+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch CALVO notices: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-AVO-2026-12-25T19:35:46+00:00: The read operation timed out",
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
