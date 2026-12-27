@@ -1,51 +1,55 @@
 {
-  "generated_utc": "2026-12-27T06:00:41.545480+00:00",
+  "generated_utc": "2026-12-27T06:06:45.982354+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:21.297556+00:00"
+      "checked_utc": "2026-12-27T06:05:10.029171+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:30.747064+00:00"
+      "checked_utc": "2026-12-27T06:05:57.868204+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:35.907700+00:00"
+      "checked_utc": "2026-12-27T06:06:40.910470+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:36.706663+00:00"
+      "checked_utc": "2026-12-27T06:06:41.525877+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:37.812530+00:00"
+      "checked_utc": "2026-12-27T06:06:42.635663+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:38.760330+00:00"
+      "checked_utc": "2026-12-27T06:06:43.203733+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:39.590331+00:00"
+      "checked_utc": "2026-12-27T06:06:43.993017+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:40.578010+00:00"
+      "checked_utc": "2026-12-27T06:06:45.064416+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:41.140172+00:00"
+      "checked_utc": "2026-12-27T06:06:45.237147+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-27T06:00:41.541581+00:00"
+      "checked_utc": "2026-12-27T06:06:45.981169+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-26T18:45:15+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-22T17:47:08+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-23T18:41:27+00:00: HTTP Error 522: <none>",
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-21T18:24:00+00:00: HTTP Error 522: <none>"
   ],
   "alerts": [
     {
