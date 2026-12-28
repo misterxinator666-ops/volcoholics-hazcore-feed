@@ -1,52 +1,52 @@
 {
-  "generated_utc": "2026-12-28T15:01:05.343238+00:00",
+  "generated_utc": "2026-12-28T15:05:51.792063+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:00:23.891090+00:00"
+      "checked_utc": "2026-12-28T15:05:11.421868+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:00:33.523809+00:00"
+      "checked_utc": "2026-12-28T15:05:21.712937+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:00:58.053530+00:00"
+      "checked_utc": "2026-12-28T15:05:46.712880+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:00:59.921277+00:00"
+      "checked_utc": "2026-12-28T15:05:47.124431+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:01:00.997863+00:00"
+      "checked_utc": "2026-12-28T15:05:48.170609+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:01:02.206474+00:00"
+      "checked_utc": "2026-12-28T15:05:48.961090+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:01:03.179963+00:00"
+      "checked_utc": "2026-12-28T15:05:49.776547+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:01:04.586091+00:00"
+      "checked_utc": "2026-12-28T15:05:50.811850+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:01:04.722684+00:00"
+      "checked_utc": "2026-12-28T15:05:51.028894+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-28T15:01:05.324927+00:00"
+      "checked_utc": "2026-12-28T15:05:51.777094+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
-    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-27T18:27:31+00:00: HTTP Error 522: <none>"
+    "Warning: could not fetch notice DOI-USGS-HVO-2026-12-28T06:23:32+00:00: HTTP Error 522: <none>"
   ],
   "alerts": [
     {
@@ -76,6 +76,13 @@
       "detected_utc": "2026-12-28T06:51:21.029877+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-27T18:27:31+00:00",
       "source_link_type": "report"
+    },
+    {
+      "type": "storm",
+      "message": "[TROPICAL UPDATE] Central Subtropical Atlantic (AL95) | Atlantic | 48h 10% -> 0% | 7d 10% -> 0%",
+      "detected_utc": "2026-12-28T15:05:51.777914+00:00",
+      "source_url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
+      "source_link_type": "source"
     }
   ],
   "active_cyclones": []
