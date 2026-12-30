@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-30T18:20:31.054456+00:00",
+  "generated_utc": "2026-12-30T18:25:31.225523+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:03.964762+00:00"
+      "checked_utc": "2026-12-30T18:25:03.694230+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:17.713738+00:00"
+      "checked_utc": "2026-12-30T18:25:17.347364+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:26.187001+00:00"
+      "checked_utc": "2026-12-30T18:25:26.337251+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:26.938988+00:00"
+      "checked_utc": "2026-12-30T18:25:26.866597+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:27.871140+00:00"
+      "checked_utc": "2026-12-30T18:25:28.063788+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:28.487600+00:00"
+      "checked_utc": "2026-12-30T18:25:28.843442+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:29.293650+00:00"
+      "checked_utc": "2026-12-30T18:25:29.589258+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:30.532348+00:00"
+      "checked_utc": "2026-12-30T18:25:30.588814+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:30.610589+00:00"
+      "checked_utc": "2026-12-30T18:25:30.665354+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-30T18:20:31.053219+00:00"
+      "checked_utc": "2026-12-30T18:25:31.206089+00:00"
     }
   },
   "source_warnings": [
@@ -67,6 +67,13 @@
       "message": "[EARTHQUAKE UPDATE] M6 | 50 km WNW of San Antonio de los Cobres, Argentina | Depth: 186.875 km | UTC: 2026-12-30 13:08:41.538000+00:00 | Source: USGS",
       "detected_utc": "2026-12-30T13:35:29.835652+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+      "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[VOLCANO HVO] Kilauea | 2026-12-30 | YELLOW / ADVISORY | Source: USGS-HVO",
+      "detected_utc": "2026-12-30T18:25:31.224702+00:00",
+      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-30T17:09:30+00:00",
       "source_link_type": "report"
     }
   ],
