@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2026-12-30T19:05:30.024170+00:00",
+  "generated_utc": "2026-12-30T19:10:31.386446+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:03.772769+00:00"
+      "checked_utc": "2026-12-30T19:10:03.562810+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:16.721586+00:00"
+      "checked_utc": "2026-12-30T19:10:17.215804+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:25.215583+00:00"
+      "checked_utc": "2026-12-30T19:10:25.656219+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:25.869790+00:00"
+      "checked_utc": "2026-12-30T19:10:26.580629+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:26.716525+00:00"
+      "checked_utc": "2026-12-30T19:10:27.592465+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:27.351416+00:00"
+      "checked_utc": "2026-12-30T19:10:28.295863+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:28.197773+00:00"
+      "checked_utc": "2026-12-30T19:10:29.146367+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:29.411603+00:00"
+      "checked_utc": "2026-12-30T19:10:30.181133+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:29.677694+00:00"
+      "checked_utc": "2026-12-30T19:10:30.765273+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-30T19:05:30.022778+00:00"
+      "checked_utc": "2026-12-30T19:10:31.384476+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "volcano",
-      "message": "[VOLCANO HVO] Kilauea | 2026-12-29 | YELLOW / ADVISORY | Source: USGS-HVO",
-      "detected_utc": "2026-12-29T19:07:00.472734+00:00",
-      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-29T18:43:47+00:00",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6 | 50 km WNW of San Antonio de los Cobres, Argentina | Depth: 186.875 km | UTC: 2026-12-30 13:08:41.538000+00:00 | Source: USGS",
