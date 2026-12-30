@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-30T13:30:32.977810+00:00",
+  "generated_utc": "2026-12-30T13:35:29.836633+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:05.582198+00:00"
+      "checked_utc": "2026-12-30T13:35:03.579482+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:18.979063+00:00"
+      "checked_utc": "2026-12-30T13:35:16.327293+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:27.080074+00:00"
+      "checked_utc": "2026-12-30T13:35:24.459800+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:27.762444+00:00"
+      "checked_utc": "2026-12-30T13:35:24.876944+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:28.898604+00:00"
+      "checked_utc": "2026-12-30T13:35:26.139146+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:29.507292+00:00"
+      "checked_utc": "2026-12-30T13:35:27.213781+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:30.407424+00:00"
+      "checked_utc": "2026-12-30T13:35:28.082643+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:31.636005+00:00"
+      "checked_utc": "2026-12-30T13:35:29.049854+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:31.997994+00:00"
+      "checked_utc": "2026-12-30T13:35:29.237787+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-30T13:30:32.976062+00:00"
+      "checked_utc": "2026-12-30T13:35:29.834119+00:00"
     }
   },
   "source_warnings": [
@@ -59,6 +59,13 @@
       "type": "earthquake",
       "message": "[EARTHQUAKE SIGNIFICANT] M6 | 50 km WNW of San Antonio de los Cobres, Argentina | Depth: 186.875 km | UTC: 2026-12-30 13:08:41.538000+00:00 | Source: USGS",
       "detected_utc": "2026-12-30T13:30:32.977018+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE UPDATE] M6 | 50 km WNW of San Antonio de los Cobres, Argentina | Depth: 186.875 km | UTC: 2026-12-30 13:08:41.538000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-30T13:35:29.835652+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
       "source_link_type": "report"
     }
