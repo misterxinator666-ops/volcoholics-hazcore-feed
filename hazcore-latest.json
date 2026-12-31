@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-31T02:30:35.179198+00:00",
+  "generated_utc": "2026-12-31T02:35:31.182924+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:06.358885+00:00"
+      "checked_utc": "2026-12-31T02:35:03.681887+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:19.293288+00:00"
+      "checked_utc": "2026-12-31T02:35:18.084103+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:27.878443+00:00"
+      "checked_utc": "2026-12-31T02:35:26.749843+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:28.833811+00:00"
+      "checked_utc": "2026-12-31T02:35:27.219666+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:29.987162+00:00"
+      "checked_utc": "2026-12-31T02:35:28.179449+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:31.760711+00:00"
+      "checked_utc": "2026-12-31T02:35:28.798689+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:32.677263+00:00"
+      "checked_utc": "2026-12-31T02:35:29.705217+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:33.879950+00:00"
+      "checked_utc": "2026-12-31T02:35:30.724303+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:34.426068+00:00"
+      "checked_utc": "2026-12-31T02:35:30.795314+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-31T02:30:35.176689+00:00"
+      "checked_utc": "2026-12-31T02:35:31.179646+00:00"
     }
   },
   "source_warnings": [
@@ -67,6 +67,13 @@
       "message": "[VOLCANO HVO] Kilauea | 2026-12-30 | YELLOW / ADVISORY | Source: USGS-HVO",
       "detected_utc": "2026-12-30T18:25:31.224702+00:00",
       "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-30T17:09:30+00:00",
+      "source_link_type": "report"
+    },
+    {
+      "type": "earthquake",
+      "message": "[EARTHQUAKE SIGNIFICANT] M6.1 | 145 km S of Boyolangu, Indonesia | Depth: 72.102 km | UTC: 2026-12-31 02:17:00.582000+00:00 | Source: USGS",
+      "detected_utc": "2026-12-31T02:35:31.181968+00:00",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
       "source_link_type": "report"
     }
   ],
