@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-31T17:55:28.500174+00:00",
+  "generated_utc": "2026-12-31T18:00:36.717006+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:04.274413+00:00"
+      "checked_utc": "2026-12-31T18:00:06.499881+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:17.038738+00:00"
+      "checked_utc": "2026-12-31T18:00:22.142770+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:24.532351+00:00"
+      "checked_utc": "2026-12-31T18:00:30.697214+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:25.176262+00:00"
+      "checked_utc": "2026-12-31T18:00:31.708161+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:25.730255+00:00"
+      "checked_utc": "2026-12-31T18:00:32.805895+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:26.314984+00:00"
+      "checked_utc": "2026-12-31T18:00:33.991228+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:27.109166+00:00"
+      "checked_utc": "2026-12-31T18:00:34.860579+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:28.114488+00:00"
+      "checked_utc": "2026-12-31T18:00:35.906052+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:28.214159+00:00"
+      "checked_utc": "2026-12-31T18:00:36.110464+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-31T17:55:28.498848+00:00"
+      "checked_utc": "2026-12-31T18:00:36.715444+00:00"
     }
   },
   "source_warnings": [
@@ -67,6 +67,13 @@
       "message": "[EARTHQUAKE UPDATE] M6.1 | 145 km S of Boyolangu, Indonesia | Depth: 72.102 km | UTC: 2026-12-31 02:17:00.582000+00:00 | Source: USGS",
       "detected_utc": "2026-12-31T02:45:32.619776+00:00",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+      "source_link_type": "report"
+    },
+    {
+      "type": "volcano",
+      "message": "[VOLCANO HVO] Kilauea | 2026-12-31 | YELLOW / ADVISORY | Source: USGS-HVO",
+      "detected_utc": "2026-12-31T18:00:36.716043+00:00",
+      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-31T17:16:35+00:00",
       "source_link_type": "report"
     }
   ],
