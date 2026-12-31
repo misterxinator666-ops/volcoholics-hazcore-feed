@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2026-12-31T23:45:29.006636+00:00",
+  "generated_utc": "2026-12-31T23:50:28.517035+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:03.233827+00:00"
+      "checked_utc": "2026-12-31T23:50:02.604336+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:16.892032+00:00"
+      "checked_utc": "2026-12-31T23:50:16.318470+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:24.580504+00:00"
+      "checked_utc": "2026-12-31T23:50:24.126312+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:24.933842+00:00"
+      "checked_utc": "2026-12-31T23:50:24.447107+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:25.914843+00:00"
+      "checked_utc": "2026-12-31T23:50:25.407927+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:26.529215+00:00"
+      "checked_utc": "2026-12-31T23:50:25.946376+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:27.381481+00:00"
+      "checked_utc": "2026-12-31T23:50:26.782743+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:28.355727+00:00"
+      "checked_utc": "2026-12-31T23:50:27.807009+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:28.606813+00:00"
+      "checked_utc": "2026-12-31T23:50:27.871238+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2026-12-31T23:45:29.005240+00:00"
+      "checked_utc": "2026-12-31T23:50:28.515411+00:00"
     }
   },
   "source_warnings": [
@@ -73,6 +73,13 @@
       "type": "volcano",
       "message": "[PVMBG YELLOW] Rinjani | 2026-12-31T22:07:00+00:00 | activity_increase | Source: PVMBG",
       "detected_utc": "2026-12-31T23:15:29.469993+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Sinabung | 2026-12-31T23:48:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2026-12-31T23:50:28.516028+00:00",
       "source_url": "https://magma.esdm.go.id/v1/vona/",
       "source_link_type": "source"
     }
