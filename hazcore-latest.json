@@ -1,60 +1,53 @@
 {
-  "generated_utc": "2027-01-01T02:35:30.261336+00:00",
+  "generated_utc": "2027-01-01T02:40:30.625687+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:02.532306+00:00"
+      "checked_utc": "2027-01-01T02:40:04.295800+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:17.144732+00:00"
+      "checked_utc": "2027-01-01T02:40:18.151900+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:24.948152+00:00"
+      "checked_utc": "2027-01-01T02:40:25.766595+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:25.623333+00:00"
+      "checked_utc": "2027-01-01T02:40:26.168869+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:26.674174+00:00"
+      "checked_utc": "2027-01-01T02:40:27.257536+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:27.320801+00:00"
+      "checked_utc": "2027-01-01T02:40:27.886942+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:28.206792+00:00"
+      "checked_utc": "2027-01-01T02:40:28.710035+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:29.424623+00:00"
+      "checked_utc": "2027-01-01T02:40:29.718194+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:29.492868+00:00"
+      "checked_utc": "2027-01-01T02:40:30.053048+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2027-01-01T02:35:30.259002+00:00"
+      "checked_utc": "2027-01-01T02:40:30.623624+00:00"
     }
   },
   "source_warnings": [
     "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
   ],
   "alerts": [
-    {
-      "type": "earthquake",
-      "message": "[EARTHQUAKE SIGNIFICANT] M6.1 | 145 km S of Boyolangu, Indonesia | Depth: 72.102 km | UTC: 2026-12-31 02:17:00.582000+00:00 | Source: USGS",
-      "detected_utc": "2026-12-31T02:35:31.181968+00:00",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-      "source_link_type": "report"
-    },
     {
       "type": "earthquake",
       "message": "[EARTHQUAKE UPDATE] M6.1 | 145 km S of Boyolangu, Indonesia | Depth: 72.102 km | UTC: 2026-12-31 02:17:00.582000+00:00 | Source: USGS",
