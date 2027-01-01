@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2027-01-01T19:10:31.617182+00:00",
+  "generated_utc": "2027-01-01T19:15:32.070909+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:04.982541+00:00"
+      "checked_utc": "2027-01-01T19:15:04.684746+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:18.306922+00:00"
+      "checked_utc": "2027-01-01T19:15:18.309387+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:25.891699+00:00"
+      "checked_utc": "2027-01-01T19:15:26.018657+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:26.878912+00:00"
+      "checked_utc": "2027-01-01T19:15:26.783466+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:28.023970+00:00"
+      "checked_utc": "2027-01-01T19:15:27.921990+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:28.627598+00:00"
+      "checked_utc": "2027-01-01T19:15:29.381985+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:29.553385+00:00"
+      "checked_utc": "2027-01-01T19:15:30.229925+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:30.598753+00:00"
+      "checked_utc": "2027-01-01T19:15:31.344968+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:30.698195+00:00"
+      "checked_utc": "2027-01-01T19:15:31.464954+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2027-01-01T19:10:31.610730+00:00"
+      "checked_utc": "2027-01-01T19:15:32.057757+00:00"
     }
   },
   "source_warnings": [
@@ -124,6 +124,13 @@
       "detected_utc": "2027-01-01T15:35:30.279522+00:00",
       "source_url": "https://magma.esdm.go.id/v1/vona/",
       "source_link_type": "source"
+    },
+    {
+      "type": "volcano",
+      "message": "[VOLCANO HVO] Kilauea | 2027-01-01 | YELLOW / ADVISORY | Source: USGS-HVO",
+      "detected_utc": "2027-01-01T19:15:32.069705+00:00",
+      "source_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2027-01-01T18:04:33+00:00",
+      "source_link_type": "report"
     }
   ],
   "active_cyclones": []
