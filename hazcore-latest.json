@@ -1,47 +1,47 @@
 {
-  "generated_utc": "2027-01-01T03:10:30.792200+00:00",
+  "generated_utc": "2027-01-01T03:15:30.541272+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:03.306497+00:00"
+      "checked_utc": "2027-01-01T03:15:04.350427+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:16.655121+00:00"
+      "checked_utc": "2027-01-01T03:15:18.164669+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:24.480931+00:00"
+      "checked_utc": "2027-01-01T03:15:25.610204+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:25.789378+00:00"
+      "checked_utc": "2027-01-01T03:15:26.260226+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:26.906326+00:00"
+      "checked_utc": "2027-01-01T03:15:27.262120+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:27.991491+00:00"
+      "checked_utc": "2027-01-01T03:15:27.946607+00:00"
     },
     "INGV-OE": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:28.773918+00:00"
+      "checked_utc": "2027-01-01T03:15:28.790828+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:29.815977+00:00"
+      "checked_utc": "2027-01-01T03:15:29.908471+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:30.229161+00:00"
+      "checked_utc": "2027-01-01T03:15:29.976551+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2027-01-01T03:10:30.790815+00:00"
+      "checked_utc": "2027-01-01T03:15:30.538693+00:00"
     }
   },
   "source_warnings": [
@@ -108,6 +108,13 @@
       "type": "volcano",
       "message": "[PVMBG YELLOW] Marapi | 2027-01-01T02:04:00+00:00 | activity_increase | Source: PVMBG",
       "detected_utc": "2027-01-01T02:15:32.313810+00:00",
+      "source_url": "https://magma.esdm.go.id/v1/vona/",
+      "source_link_type": "source"
+    },
+    {
+      "type": "volcano",
+      "message": "[PVMBG YELLOW] Merapi | 2027-01-01T02:45:00+00:00 | activity_increase | Source: PVMBG",
+      "detected_utc": "2027-01-01T03:15:30.540230+00:00",
       "source_url": "https://magma.esdm.go.id/v1/vona/",
       "source_link_type": "source"
     }
