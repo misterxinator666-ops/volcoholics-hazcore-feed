@@ -1,51 +1,53 @@
 {
-  "generated_utc": "2027-01-02T11:10:31.829172+00:00",
+  "generated_utc": "2027-01-02T11:15:35.012162+00:00",
   "status": "ok",
   "coverage_status": "degraded",
   "source_health": {
     "USGS-Earthquakes": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:04.919468+00:00"
+      "checked_utc": "2027-01-02T11:15:06.010310+00:00"
     },
     "USGS-Volcanoes": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:18.940453+00:00"
+      "checked_utc": "2027-01-02T11:15:19.880974+00:00"
     },
     "USGS-HVO": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:26.820261+00:00"
+      "checked_utc": "2027-01-02T11:15:27.664379+00:00"
     },
     "IMO": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:27.471138+00:00"
+      "checked_utc": "2027-01-02T11:15:28.057910+00:00"
     },
     "INGV-OV": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:28.565796+00:00"
+      "checked_utc": "2027-01-02T11:15:29.075844+00:00"
     },
     "JMA": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:29.126645+00:00"
+      "checked_utc": "2027-01-02T11:15:29.697692+00:00"
     },
     "INGV-OE": {
-      "status": "completed",
-      "checked_utc": "2027-01-02T11:10:30.017729+00:00"
+      "status": "unavailable",
+      "error": "HTTPError",
+      "checked_utc": "2027-01-02T11:15:32.848682+00:00"
     },
     "PVMBG": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:30.992942+00:00"
+      "checked_utc": "2027-01-02T11:15:33.882760+00:00"
     },
     "NHC-Storms": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:31.074645+00:00"
+      "checked_utc": "2027-01-02T11:15:34.225932+00:00"
     },
     "NHC-Active": {
       "status": "completed",
-      "checked_utc": "2027-01-02T11:10:31.817570+00:00"
+      "checked_utc": "2027-01-02T11:15:35.000442+00:00"
     }
   },
   "source_warnings": [
-    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)"
+    "Warning: could not fetch YVO notices: Expecting value: line 1 column 1 (char 0)",
+    "Warning: INGV-OE unavailable: HTTP Error 503: Service Unavailable"
   ],
   "alerts": [
     {
